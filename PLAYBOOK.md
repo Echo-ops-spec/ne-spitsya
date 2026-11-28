@@ -18,4 +18,4 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 ## Log
 | # | title | source idea (situation only) | youtube id | status |
 |---|-------|------------------------------|-----------|--------|
-| 001 | Он вернулся домой. Но ночью он снова там. | original | D01XSGKuiOg | private, waiting for yes |
+| 001 | Он вернулся домой. Но ночью он снова там. | original | D01XSGKuiOg | scheduled 2026-11-29 04:00 Riga |
