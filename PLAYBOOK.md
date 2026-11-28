@@ -1,0 +1,21 @@
+# «не спится» — how a daily run works
+
+Channel: YouTube «не спится» (@echo-j8t, channel id UC0M08a5cBGh3MRBWzaeQbWg).
+Zapier YouTube connection for this channel: **02f60a59-afb1-82ed-9096-be48afaeb9c9** (always pass it as connection_id — the default connection is a different channel!).
+Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war, coming home, PTSD — told from the inside, quiet, 3am mood.
+
+## Each daily run: make 3 videos
+1. **Find material.** Search the web for war / homecoming / PTSD stories in books, films, series and podcasts (memoirs, interviews with veterans, novels, documentaries). Take only the *situation or feeling* (e.g. "a medic who can't sleep in silence", "a soldier who keeps his boots by the door").
+2. **Change the setting.** Never retell a source: new character, place, era, details. No real names, no countries, flags, sides or politics. Nothing glorifying violence; no gore; no suicide or self-harm.
+3. **Write an original script** (6–8 short Russian lines, 18–25 s of speech), third person «он/она», ending on a line that hits. No quotes from the source.
+4. Save it as `scripts/NNN.json` (format in `pipeline/make_video.py`, example `scripts/001.json`). Scenes: HOME (rainy street), WAR (night field, flashes), ROOM (figure by window), or null (text on black). Use `flash_after_line` for a sudden-sound/flashback beat at most once per video. Add a short title with #shorts and a description that always contains «Если тебе тяжело — поговори с кем-то. Ты не один.»
+5. Render: `pip install --break-system-packages piper-tts scipy pillow numpy` (if missing), then `python3 pipeline/make_video.py scripts/NNN.json /tmp/outNNN`. Look at 3–4 frames before publishing.
+6. Copy the mp4 to `videos/`, commit, push to main.
+7. Upload with Zapier YouTube `upload_video`, connection 02f60a59-afb1-82ed-9096-be48afaeb9c9, video = `https://raw.githubusercontent.com/Echo-ops-spec/ne-spitsya/main/videos/<file>`, **privacy_status private**, notify_subscribers false, made_for_kids false, default_language ru.
+8. Message the user (Latvian, short): the 3 titles + links, ask «Publicēt?».
+9. **Only after the user says yes**, schedule them with a raw PUT `https://www.googleapis.com/youtube/v3/videos?part=status`, body `{"id":..., "status":{"privacyStatus":"private","publishAt":"<UTC>","license":"youtube","embeddable":true,"publicStatsViewable":true,"selfDeclaredMadeForKids":false}}` for the next free slots of 20:00, 04:00, 12:00 Europe/Riga (one video per slot). Never make anything public without that yes.
+
+## Log
+| # | title | source idea (situation only) | youtube id | status |
+|---|-------|------------------------------|-----------|--------|
+| 001 | Он вернулся домой. Но ночью он снова там. | original | | |
