@@ -20,3 +20,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 |---|-------|------------------------------|-----------|--------|
 | 001 | Он вернулся домой. Но ночью он снова там. | original | D01XSGKuiOg | scheduled 2026-11-29 04:00 Riga |
 | 002 | Она ждала его год. Он вернулся. Но не весь. | families of returning soldiers also carry PTSD (veteran memoirs) | a22mUkbA9NM | scheduled 2026-11-29 12:00 Riga |
+| 003 | Она всегда садится спиной к стене. | hypervigilance: back to the wall, counting exits (Combat Stress 100 podcast) | Njl9jbWfPJA | private, awaiting yes |
+| 004 | Кровать слишком мягкая. Он спит на полу. | can't sleep in a bed after deployment (Paradise Institute podcast) | AmOEV_f49ZU | private, awaiting yes |
+| 005 | Каждую ночь он проверяет замок. Три раза. | nightly lock/perimeter checking (veteran stories, Make the Connection) | LUSPWNj45wA | private, awaiting yes |
