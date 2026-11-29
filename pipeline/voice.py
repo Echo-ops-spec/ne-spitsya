@@ -8,10 +8,20 @@ def ensure_model():
     for f in ("ru_RU-ruslan-medium.onnx","ru_RU-ruslan-medium.onnx.json"):
         p=os.path.join(HERE,f)
         if not os.path.exists(p): urllib.request.urlretrieve(base+f,p)
-def synth(text,ls):
+def synth(text,ls,tries=5):
+    # Piper sometimes ends a phrase abruptly (last syllable clipped). Render a few takes, keep the one whose end decays most.
+    best=None
+    for _ in range(tries):
+        a=synth1(text,ls); nz=np.where(np.abs(a)>0.004)[0]; e=nz[-1]
+        score=np.abs(a[max(e-int(SR*0.05),0):e]).max()/np.abs(a).max()
+        if best is None or score<best[0]: best=(score,a)
+        if score<0.06: break
+    return best[1]
+def synth1(text,ls):
     p=subprocess.run([sys.executable,"-m","piper","-m",MODEL,"--length-scale",str(ls),"--noise-scale","0.8","--noise-w","0.95","--output-raw"],input=text.encode(),capture_output=True)
     a=np.frombuffer(p.stdout,np.int16).astype(np.float32)/32768
-    nz=np.where(np.abs(a)>0.01)[0]; return a[max(nz[0]-200,0):nz[-1]+800]
+    nz=np.where(np.abs(a)>0.004)[0]  # low threshold so soft last syllables are kept
+    return np.concatenate([a[max(nz[0]-300,0):nz[-1]+1],np.zeros(int(SR*0.18),np.float32)])
 def breath(rng):
     d=rng.uniform(0.5,0.7); n=int(SR*d)
     x=np.cumsum(rng.normal(0,1,n)); x-=np.convolve(x,np.ones(400)/400,"same"); y=np.zeros(n)
@@ -25,13 +35,15 @@ def make(lines,out):
     for ln in lines:
         if ln.get("breath"):
             for p in (np.zeros(int(SR*0.15)),breath(rng),np.zeros(int(SR*0.08))): parts.append(p); pos+=len(p)
-        if ln.get("silent"):  # text-only line (inner thought): no voice, just time on screen
+        if ln.get("silent") and not ln.get("inner"):  # text-only line (inner thought): no voice, just time on screen
             n=int(SR*ln["silent"]); timing.append({"text":ln["text"],"start":pos/SR,"end":(pos+n)/SR})
             parts.append(np.zeros(n)); pos+=n; z=np.zeros(int(SR*ln.get("pause",0.6))); parts.append(z); pos+=len(z); continue
         seg=synth(ln["text"],ln.get("ls",1.25))
         if ln.get("pitch"):  # <1 = lower + slower (older man)
             k=ln["pitch"]; seg=np.interp(np.arange(0,len(seg)-1,k),np.arange(len(seg)),seg).astype(np.float32)
-        f=int(SR*0.12); seg[-f:]*=np.linspace(1,0,f); seg*=rng.uniform(0.85,1.0)
+        f=int(SR*0.04); seg[-f:]*=np.linspace(1,0,f); seg*=rng.uniform(0.9,1.0)  # fade only the silent tail
+        if ln.get("inner"):  # inner voice: quieter, softer, darker
+            seg=sosfilt(butter(2,3000,btype="low",fs=SR,output="sos"),seg).astype(np.float32)*0.42
         timing.append({"text":ln["text"],"start":pos/SR,"end":(pos+len(seg))/SR})
         parts.append(seg); pos+=len(seg); z=np.zeros(int(SR*ln.get("pause",1.0))); parts.append(z); pos+=len(z)
     y=np.concatenate(parts); y/=np.abs(y).max()*1.1
