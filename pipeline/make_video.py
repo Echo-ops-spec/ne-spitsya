@@ -36,11 +36,13 @@ def main(script_path,out):
                 im.paste(b,(sx,1060+sy))
             x0,y=130,330; sp=d.textlength(" ",font=FN)*1.9; x=x0
             for li in lines:
+                if S["lines"][li].get("gap") and x!=x0: x=x0; y+=100
+                if S["lines"][li].get("gap"): y+=40
                 for w,ws in WT[li]:
                     if t<ws: break
                     wl=d.textlength(w,font=FN)
                     if x+wl>W-120: x=x0; y+=100
-                    al=min(1,(t-ws)/0.12); d.text((x,y),w,font=FN,fill=tuple(int(235*al) for _ in range(3))); x+=wl+sp
+                    al=min(1,(t-ws)/0.12)*(0.6 if S["lines"][li].get("silent") else 1); d.text((x,y),w,font=FN,fill=tuple(int(235*al) for _ in range(3))); x+=wl+sp
             if FLASH<=t<FLASH+0.12: im=Image.blend(im,Image.new("RGB",(W,H),(255,250,240)),0.85)
         else:
             a=min(1,(t-VEND)/0.8); f=ImageFont.truetype(NARROW,46); s="не спится"

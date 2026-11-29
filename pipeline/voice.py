@@ -25,7 +25,13 @@ def make(lines,out):
     for ln in lines:
         if ln.get("breath"):
             for p in (np.zeros(int(SR*0.15)),breath(rng),np.zeros(int(SR*0.08))): parts.append(p); pos+=len(p)
-        seg=synth(ln["text"],ln.get("ls",1.25)); f=int(SR*0.12); seg[-f:]*=np.linspace(1,0,f); seg*=rng.uniform(0.85,1.0)
+        if ln.get("silent"):  # text-only line (inner thought): no voice, just time on screen
+            n=int(SR*ln["silent"]); timing.append({"text":ln["text"],"start":pos/SR,"end":(pos+n)/SR})
+            parts.append(np.zeros(n)); pos+=n; z=np.zeros(int(SR*ln.get("pause",0.6))); parts.append(z); pos+=len(z); continue
+        seg=synth(ln["text"],ln.get("ls",1.25))
+        if ln.get("pitch"):  # <1 = lower + slower (older man)
+            k=ln["pitch"]; seg=np.interp(np.arange(0,len(seg)-1,k),np.arange(len(seg)),seg).astype(np.float32)
+        f=int(SR*0.12); seg[-f:]*=np.linspace(1,0,f); seg*=rng.uniform(0.85,1.0)
         timing.append({"text":ln["text"],"start":pos/SR,"end":(pos+len(seg))/SR})
         parts.append(seg); pos+=len(seg); z=np.zeros(int(SR*ln.get("pause",1.0))); parts.append(z); pos+=len(z)
     y=np.concatenate(parts); y/=np.abs(y).max()*1.1
