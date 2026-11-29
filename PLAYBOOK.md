@@ -7,7 +7,7 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 ## Each daily run: make 3 videos
 1. **Find material.** Search the web for war / homecoming / PTSD stories in books, films, series and podcasts (memoirs, interviews with veterans, novels, documentaries). Take only the *situation or feeling* (e.g. "a medic who can't sleep in silence", "a soldier who keeps his boots by the door").
 2. **Change the setting.** Never retell a source: new character, place, era, details. No real names, no countries, flags, sides or politics. Nothing glorifying violence; no gore; no suicide or self-harm.
-3. **Write an original script** (6–8 short Russian lines, 18–25 s of speech), third person «он/она», ending on a line that hits. No quotes from the source.
+3. **Write an original script** (6–8 short Russian lines, 18–25 s of speech), third person «он» — **always from the man's side: the main character is always a man** (user rule 2026-11-29), ending on a line that hits. No quotes from the source.
 4. Save it as `scripts/NNN.json` (format in `pipeline/make_video.py`, example `scripts/001.json`). Scenes: HOME (rainy street), WAR (night field, flashes), ROOM (figure by window), or null (text on black). Use `flash_after_line` for a sudden-sound/flashback beat at most once per video. Add a short title with #shorts and a description that always contains «Если тебе тяжело — поговори с кем-то. Ты не один.»
 5. Render: `pip install --break-system-packages piper-tts scipy pillow numpy` (if missing), then `python3 pipeline/make_video.py scripts/NNN.json /tmp/outNNN`. Look at 3–4 frames before publishing.
 6. Copy the mp4 to `videos/`, commit, push to main.
@@ -20,6 +20,7 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 |---|-------|------------------------------|-----------|--------|
 | 001 | Он вернулся домой. Но ночью он снова там. | original | D01XSGKuiOg | scheduled 2026-11-29 04:00 Riga |
 | 002 | Она ждала его год. Он вернулся. Но не весь. | families of returning soldiers also carry PTSD (veteran memoirs) | a22mUkbA9NM | scheduled 2026-11-29 12:00 Riga |
-| 003 | Она всегда садится спиной к стене. | hypervigilance: back to the wall, counting exits (Combat Stress 100 podcast) | Njl9jbWfPJA | private, awaiting yes |
+| 003 | ~~Она всегда садится спиной к стене.~~ (female lead — replaced) | — | Njl9jbWfPJA | private, not to publish |
+| 003m | Он всегда садится спиной к стене. | hypervigilance: back to the wall, counting exits (Combat Stress 100 podcast) | ubLfgQauav4 | private, awaiting yes |
 | 004 | Кровать слишком мягкая. Он спит на полу. | can't sleep in a bed after deployment (Paradise Institute podcast) | AmOEV_f49ZU | private, awaiting yes |
 | 005 | Каждую ночь он проверяет замок. Три раза. | nightly lock/perimeter checking (veteran stories, Make the Connection) | LUSPWNj45wA | private, awaiting yes |
