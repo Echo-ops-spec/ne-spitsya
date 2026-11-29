@@ -25,3 +25,4 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 003m | Он всегда садится спиной к стене. | hypervigilance: back to the wall, counting exits (Combat Stress 100 podcast) | ubLfgQauav4 | scheduled 2026-11-29 20:00 Riga |
 | 004 | Кровать слишком мягкая. Он спит на полу. | can't sleep in a bed after deployment (Paradise Institute podcast) | AmOEV_f49ZU | scheduled 2026-11-30 04:00 Riga |
 | 005 | Каждую ночь он проверяет замок. Три раза. | nightly lock/perimeter checking (veteran stories, Make the Connection) | LUSPWNj45wA | scheduled 2026-11-30 12:00 Riga |
+| 006 | «Ну как ты там?» — «Нормально, бать». | user idea: father asks simple questions, son says «нормально», inner voice tells the truth | — | approved; upload throttled by Zapier, target 2026-11-30 20:00 Riga |
