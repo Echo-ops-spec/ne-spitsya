@@ -1,0 +1,13 @@
+{"id":"002","title":"Она ждала его год. Он вернулся. Но не весь. #shorts",
+ "description":"Война не отпускает одного. Она забирает всех, кто ждал.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #семья #грустныйэдит #shorts",
+ "source_idea":"families of returning soldiers live with PTSD too (veteran memoirs / AARP interview with J. Parent) — situation only, new characters",
+ "lines":[{"text":"Она ждала его год.","ls":1.28,"pause":0.7},
+          {"text":"Считала дни до звонка в дверь.","ls":1.22,"pause":1.2},
+          {"text":"Он вернулся.","ls":1.3,"pause":0.9,"breath":true},
+          {"text":"Те же глаза. Тот же голос.","ls":1.25,"pause":1.1},
+          {"text":"Но иногда он смотрит сквозь неё —","ls":1.22,"pause":0.35},
+          {"text":"туда, где её не было.","ls":1.3,"pause":1.4,"breath":true},
+          {"text":"Война не отпускает одного.","ls":1.28,"pause":0.6},
+          {"text":"Она забирает всех, кто ждал.","ls":1.32,"pause":1.8}],
+ "groups":[{"lines":[0,1],"scene":"HOME"},{"lines":[2,3],"scene":null},{"lines":[4,5],"scene":"ROOM"},{"lines":[6,7],"scene":null}],
+ "flash_after_line":5}

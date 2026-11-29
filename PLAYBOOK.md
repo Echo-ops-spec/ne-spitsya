@@ -19,3 +19,4 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | # | title | source idea (situation only) | youtube id | status |
 |---|-------|------------------------------|-----------|--------|
 | 001 | Он вернулся домой. Но ночью он снова там. | original | D01XSGKuiOg | scheduled 2026-11-29 04:00 Riga |
+| 002 | Она ждала его год. Он вернулся. Но не весь. | families of returning soldiers also carry PTSD (veteran memoirs) | | |
