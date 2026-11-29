@@ -1,0 +1,13 @@
+{"id":"005","title":"Каждую ночь он проверяет замок. Три раза. #shorts",
+ "description":"Он запирает дверь от того, что уже внутри.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #отец #грустныйэдит #shorts",
+ "source_idea":"night routines of checking locks and perimeter after coming home (veteran stories, Make the Connection) — situation only, new characters",
+ "lines":[{"text":"Каждую ночь отец проверяет замок.","ls":1.25,"pause":0.8},
+          {"text":"Один раз. Второй. Третий.","ls":1.35,"pause":1.2},
+          {"text":"Сын думал, что он боится воров.","ls":1.25,"pause":1.0,"breath":true},
+          {"text":"Однажды гремит гроза —","ls":1.22,"pause":0.3},
+          {"text":"и отец оказывается на полу.","ls":1.28,"pause":1.3,"breath":true},
+          {"text":"Тогда сын понял.","ls":1.3,"pause":0.7},
+          {"text":"Он запирает дверь","ls":1.25,"pause":0.3},
+          {"text":"от того, что уже внутри.","ls":1.38,"pause":1.8}],
+ "groups":[{"lines":[0,1],"scene":"ROOM"},{"lines":[2],"scene":null},{"lines":[3,4],"scene":"HOME"},{"lines":[5,6,7],"scene":null}],
+ "flash_after_line":3}

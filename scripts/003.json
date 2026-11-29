@@ -1,0 +1,13 @@
+{"id":"003","title":"Она всегда садится спиной к стене. #shorts",
+ "description":"Праздник закончился. Её дежурство — нет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #грустныйэдит #shorts",
+ "source_idea":"hypervigilance after service: always watching exits, back to the wall (Combat Stress 100 podcast episode on hypervigilance) — situation only, new character and place",
+ "lines":[{"text":"На дне рождения дочери","ls":1.25,"pause":0.4},
+          {"text":"она снова садится спиной к стене.","ls":1.25,"pause":1.1},
+          {"text":"Две двери. Одно окно.","ls":1.3,"pause":0.9,"breath":true},
+          {"text":"Она считает их, не замечая.","ls":1.25,"pause":1.0},
+          {"text":"Лопается шарик —","ls":1.2,"pause":0.3},
+          {"text":"и все смеются. Кроме неё.","ls":1.3,"pause":1.4,"breath":true},
+          {"text":"Праздник закончился в восемь.","ls":1.28,"pause":0.6},
+          {"text":"Её дежурство — нет.","ls":1.35,"pause":1.8}],
+ "groups":[{"lines":[0,1],"scene":"ROOM"},{"lines":[2,3],"scene":null},{"lines":[4,5],"scene":"HOME"},{"lines":[6,7],"scene":null}],
+ "flash_after_line":4}

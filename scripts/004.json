@@ -1,0 +1,13 @@
+{"id":"004","title":"Кровать слишком мягкая. Он спит на полу. #shorts",
+ "description":"Дома мягко. Но тело помнит другое.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #бессонница #грустныйэдит #shorts",
+ "source_idea":"veterans who can't sleep in a bed after deployment (Paradise Institute podcast, 'From combat zones to bedrooms') — situation only, new character",
+ "lines":[{"text":"Мать застелила ему новую постель.","ls":1.25,"pause":1.0},
+          {"text":"Чистую. Мягкую. Как в детстве.","ls":1.28,"pause":1.2},
+          {"text":"В три часа ночи он лежит на полу.","ls":1.25,"pause":0.9,"breath":true},
+          {"text":"Ботинки рядом. Свет выключен.","ls":1.28,"pause":1.1},
+          {"text":"Так тело наконец верит,","ls":1.22,"pause":0.3},
+          {"text":"что можно закрыть глаза.","ls":1.3,"pause":1.4,"breath":true},
+          {"text":"Утром он заправляет кровать,","ls":1.25,"pause":0.5},
+          {"text":"чтобы она не узнала.","ls":1.35,"pause":1.8}],
+ "groups":[{"lines":[0,1],"scene":"HOME"},{"lines":[2,3],"scene":"ROOM"},{"lines":[4,5],"scene":"WAR"},{"lines":[6,7],"scene":null}],
+ "flash_after_line":null}
