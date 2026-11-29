@@ -13,14 +13,14 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 6. Copy the mp4 to `videos/`, commit, push to main.
 7. Upload with Zapier YouTube `upload_video`, connection 02f60a59-afb1-82ed-9096-be48afaeb9c9, video = `https://raw.githubusercontent.com/Echo-ops-spec/ne-spitsya/main/videos/<file>`, **privacy_status private**, notify_subscribers false, made_for_kids false, default_language ru.
 8. Message the user (Latvian, short): the 3 titles + links, ask «Publicēt?».
-9. **Only after the user says yes**, schedule them with a raw PUT `https://www.googleapis.com/youtube/v3/videos?part=status`, body `{"id":..., "status":{"privacyStatus":"private","publishAt":"<UTC>","license":"youtube","embeddable":true,"publicStatsViewable":true,"selfDeclaredMadeForKids":false}}` for the next free slots of 20:00, 04:00, 12:00 Europe/Riga (one video per slot). Never make anything public without that yes.
+9. **Only after the user says yes**, schedule them with a raw PUT `https://www.googleapis.com/youtube/v3/videos` with querystring `{"part":"status"}` (put part in querystring, NOT in the URL — that fails with "'status'"), body `{"id":..., "status":{"privacyStatus":"private","publishAt":"<UTC>","license":"youtube","embeddable":true,"publicStatsViewable":true,"selfDeclaredMadeForKids":false}}` for the next free slots of 20:00, 04:00, 12:00 Europe/Riga (one video per slot). Never make anything public without that yes.
 
 ## Log
 | # | title | source idea (situation only) | youtube id | status |
 |---|-------|------------------------------|-----------|--------|
 | 001 | Он вернулся домой. Но ночью он снова там. | original | D01XSGKuiOg | scheduled 2026-11-29 04:00 Riga |
 | 002 | Она ждала его год. Он вернулся. Но не весь. | families of returning soldiers also carry PTSD (veteran memoirs) | a22mUkbA9NM | scheduled 2026-11-29 12:00 Riga |
-| 003 | ~~Она всегда садится спиной к стене.~~ (female lead — replaced) | — | Njl9jbWfPJA | private, not to publish |
-| 003m | Он всегда садится спиной к стене. | hypervigilance: back to the wall, counting exits (Combat Stress 100 podcast) | ubLfgQauav4 | private, awaiting yes |
-| 004 | Кровать слишком мягкая. Он спит на полу. | can't sleep in a bed after deployment (Paradise Institute podcast) | AmOEV_f49ZU | private, awaiting yes |
-| 005 | Каждую ночь он проверяет замок. Три раза. | nightly lock/perimeter checking (veteran stories, Make the Connection) | LUSPWNj45wA | private, awaiting yes |
+| 003 | ~~Она всегда садится спиной к стене.~~ (female lead — replaced) | — | Njl9jbWfPJA | deleted from YouTube 2026-11-29 |
+| 003m | Он всегда садится спиной к стене. | hypervigilance: back to the wall, counting exits (Combat Stress 100 podcast) | ubLfgQauav4 | scheduled 2026-11-29 20:00 Riga |
+| 004 | Кровать слишком мягкая. Он спит на полу. | can't sleep in a bed after deployment (Paradise Institute podcast) | AmOEV_f49ZU | scheduled 2026-11-30 04:00 Riga |
+| 005 | Каждую ночь он проверяет замок. Три раза. | nightly lock/perimeter checking (veteran stories, Make the Connection) | LUSPWNj45wA | scheduled 2026-11-30 12:00 Riga |
