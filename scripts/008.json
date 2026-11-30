@@ -1,0 +1,78 @@
+{
+ "id": "008",
+ "title": "Он пошёл за хлебом. Вернулся без него. #shorts",
+ "description": "Дома он скажет: хлеба не было.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #грустныйэдит #shorts",
+ "source_idea": "crowded stores overwhelming after deployment (Military OneSource 'Reunion and Reintegration Stories' podcast) — situation only; new man, bakery aisle, rain",
+ "lines": [
+  {
+   "text": "Ему нужен был только хлеб.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Музыка. Люди. Тележки. Свет.",
+   "ls": 1.28,
+   "pause": 0.45
+  },
+  {
+   "text": "Кто-то за спиной роняет банку.",
+   "ls": 1.2,
+   "pause": 0.4
+  },
+  {
+   "text": "Два выхода. Касса. Склад.",
+   "ls": 1.2,
+   "pause": 0.35,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Дыши. Ты дома. Это просто хлеб.",
+   "ls": 1.2,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Он ставит корзину на пол и выходит под дождь.",
+   "ls": 1.2,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Дома он скажет: хлеба не было.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}

@@ -1,0 +1,83 @@
+{
+ "id": "009",
+ "title": "Сын стал ходить тихо. Из-за него. #shorts",
+ "description": "Пусть хоть в этом доме будет громко.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #отец #сын #грустныйэдит #shorts",
+ "source_idea": "children of returning soldiers learning to be quiet around a parent (families' accounts in books on combat PTSD and family life) — situation only; new father and young son",
+ "lines": [
+  {
+   "text": "Раньше сын носился по квартире и кричал.",
+   "ls": 1.2,
+   "pause": 0.45
+  },
+  {
+   "text": "Теперь ходит тихо. Будто знает.",
+   "ls": 1.25,
+   "pause": 0.5
+  },
+  {
+   "text": "Ночью отец снова там.",
+   "ls": 1.25,
+   "pause": 0.45
+  },
+  {
+   "text": "Утром — шёпот: «Пап, ты спал?»",
+   "ls": 1.2,
+   "pause": 0.4,
+   "gap": true
+  },
+  {
+   "text": "Спал, малой. Нормально.",
+   "ls": 1.2,
+   "pause": 0.4
+  },
+  {
+   "text": "Это я научил его тишине.",
+   "ls": 1.2,
+   "pause": 0.45,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Вечером он включает музыку погромче.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Пусть хоть в этом доме будет громко.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

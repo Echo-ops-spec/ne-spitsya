@@ -1,0 +1,83 @@
+{
+ "id": "007",
+ "title": "Салют в полночь. Он вышел на лестницу. #shorts",
+ "description": "Иногда «с праздником» — это просто посидеть рядом.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #новыйгод #отец #сын #грустныйэдит #shorts",
+ "source_idea": "fireworks/celebrations as a trigger after service (Healing Connection podcast, ep. 'After the Fireworks') — situation only; new family, midnight stairwell, son",
+ "lines": [
+  {
+   "text": "Без пяти двенадцать. Все за столом.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он смотрит на часы чаще, чем на людей.",
+   "ls": 1.2,
+   "pause": 0.5
+  },
+  {
+   "text": "Полночь. За окном — первый залп.",
+   "ls": 1.25,
+   "pause": 0.4
+  },
+  {
+   "text": "Он уже на лестнице. Спиной к стене.",
+   "ls": 1.2,
+   "pause": 0.45
+  },
+  {
+   "text": "Считай. Это небо. Просто небо.",
+   "ls": 1.2,
+   "pause": 0.4,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Сын выходит следом. Садится рядом. Молча.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "С Новым годом, пап.",
+   "ls": 1.2,
+   "pause": 0.5
+  },
+  {
+   "text": "В этот раз он не один на лестнице.",
+   "ls": 1.28,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3,
+    4
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}
