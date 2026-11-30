@@ -26,3 +26,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 004 | Кровать слишком мягкая. Он спит на полу. | can't sleep in a bed after deployment (Paradise Institute podcast) | AmOEV_f49ZU | scheduled 2026-11-30 04:00 Riga |
 | 005 | Каждую ночь он проверяет замок. Три раза. | nightly lock/perimeter checking (veteran stories, Make the Connection) | LUSPWNj45wA | scheduled 2026-11-30 12:00 Riga |
 | 006 | «Ну как ты там?» — «Нормально, бать». | user idea: father asks simple questions, son says «нормально», inner voice tells the truth | Pe_9-PUesq8 | scheduled 2026-11-30 20:00 Riga |
+| 007 | Салют в полночь. Он вышел на лестницу. | fireworks/celebrations as a trigger (Healing Connection podcast, "After the Fireworks") | LWS8rcbXQYM | private, awaiting user yes |
+| 008 | Он пошёл за хлебом. Вернулся без него. | crowded stores overwhelm after deployment (Military OneSource "Reunion and Reintegration Stories") | PQU_mlStBZg | private, awaiting user yes |
+| 009 | Сын стал ходить тихо. Из-за него. | children learning to be quiet around a returning parent (books on combat PTSD & families) | IyQ8mh31W2M | private, awaiting user yes |
