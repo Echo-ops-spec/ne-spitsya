@@ -1,0 +1,83 @@
+{
+ "id": "010",
+ "title": "Пакет на обочине. Он резко свернул. #shorts",
+ "description": "Головой он дома. Руками — ещё там.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #вернулсядомой #грустныйэдит #shorts",
+ "source_idea": "veterans' driving anxiety: swerving around roadside bags/debris after deployment (Drive On podcast, veteran reintegration stories) — situation only; new man, ordinary highway, wife in the car",
+ "lines": [
+  {
+   "text": "Обычная трасса. Вечер. Жена рядом.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Впереди на обочине — пакет.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Руки сами уводят машину влево.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там такие пакеты не трогали.",
+   "ls": 1.22,
+   "pause": 0.4,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Здесь — просто мусор.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Жена молчит. Она уже привыкла.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он знает, что всё хорошо. Тело — не знает.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Головой он дома. Руками — ещё там.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}

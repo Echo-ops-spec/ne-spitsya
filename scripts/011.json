@@ -1,0 +1,84 @@
+{
+ "id": "011",
+ "title": "Он мечтал о тишине. Теперь она его пугает. #shorts",
+ "description": "Учиться жить, когда никто не стреляет — тоже работа.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #тишина #грустныйэдит #shorts",
+ "source_idea": "missing the adrenaline and clarity of deployment, feeling empty in a calm civilian evening (Drive On podcast 'Fighting the rush after combat') — situation only; new man, quiet evening at home",
+ "lines": [
+  {
+   "text": "Тихий вечер. Чай. Жена рядом.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Всё, о чём он там мечтал.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "А внутри — пусто.",
+   "ls": 1.25,
+   "pause": 0.5
+  },
+  {
+   "text": "Там каждая минута была настоящей.",
+   "ls": 1.22,
+   "pause": 0.4,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Там он точно знал, зачем проснулся.",
+   "ls": 1.22,
+   "pause": 0.4,
+   "inner": true
+  },
+  {
+   "text": "Стыдно скучать по тому, что чуть не убило.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Он берёт её за руку. Крепче, чем нужно.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Учится жить, когда никто не стреляет.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
