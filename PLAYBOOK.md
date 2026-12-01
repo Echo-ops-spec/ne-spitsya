@@ -29,3 +29,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 007 | Салют в полночь. Он вышел на лестницу. | fireworks/celebrations as a trigger (Healing Connection podcast, "After the Fireworks") | LWS8rcbXQYM | scheduled 2026-12-01 04:00 Riga |
 | 008 | Он пошёл за хлебом. Вернулся без него. | crowded stores overwhelm after deployment (Military OneSource "Reunion and Reintegration Stories") | PQU_mlStBZg | scheduled 2026-12-01 12:00 Riga |
 | 009 | Сын стал ходить тихо. Из-за него. | children learning to be quiet around a returning parent (books on combat PTSD & families) | IyQ8mh31W2M | scheduled 2026-12-01 20:00 Riga |
+| 010 | Пакет на обочине. Он резко свернул. | swerving around roadside bags while driving after deployment (Drive On podcast) | x4XF3gMfO_I | private, awaiting user yes |
+| 011 | Он мечтал о тишине. Теперь она его пугает. | missing the adrenaline, emptiness in calm life (Drive On "Fighting the rush after combat") | Bq1M3IPEkPI | private, awaiting user yes |
+| 012 | Второй день рождения. Он ставит три кружки. | "Alive Day" — anniversary of the day he survived (Alive Day memoirs) | rU1vAdWrg78 | private, awaiting user yes |
