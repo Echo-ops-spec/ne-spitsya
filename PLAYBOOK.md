@@ -32,3 +32,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 010 | Пакет на обочине. Он резко свернул. | swerving around roadside bags while driving after deployment (Drive On podcast) | x4XF3gMfO_I | scheduled 2026-12-02 04:00 Riga |
 | 011 | Он мечтал о тишине. Теперь она его пугает. | missing the adrenaline, emptiness in calm life (Drive On "Fighting the rush after combat") | Bq1M3IPEkPI | scheduled 2026-12-02 12:00 Riga |
 | 012 | Второй день рождения. Он ставит три кружки. | "Alive Day" — anniversary of the day he survived (Alive Day memoirs) | rU1vAdWrg78 | scheduled 2026-12-02 20:00 Riga |
+| 013 | Хлопок на остановке. Рука ищет ремень. | hand reaching for a weapon no longer there; startle at bangs (NPR "Returned combat veteran: anxiety trumps logic") | 3F4bLIqOCCs | private, awaiting approval |
+| 014 | Сосед жжёт листья. Он закрывает все окна. | smell of smoke as a trauma trigger (veteran accounts on olfaction & PTSD; Stanford "Returning Home") | 0_OFGt-qPHo | private, awaiting approval |
+| 015 | Он пишет другу. Два года без ответа. | texting a dead friend's number; remembering fallen friends (Military Times "Remember them") | 968GD25mbkE | private, awaiting approval |
