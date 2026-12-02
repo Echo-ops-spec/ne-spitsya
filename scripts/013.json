@@ -1,0 +1,76 @@
+{
+ "id": "013",
+ "title": "Хлопок на остановке. Рука ищет ремень. #shorts",
+ "description": "Теперь рука всегда занята. Так легче.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #грустныйэдит #shorts",
+ "source_idea": "hand reaching for a weapon that is no longer there; startle at loud bangs (NPR 'Returned combat veteran: anxiety trumps logic') — situation only; new man, bus stop, daughter",
+ "lines": [
+  {
+   "text": "На остановке хлопнул глушитель.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Его рука сразу метнулась к груди.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Туда, где раньше был ремень.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ремня давно нет. Есть куртка. И дочь рядом.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Спокойно. Ты дома.",
+   "ls": 1.22,
+   "pause": 0.4,
+   "inner": true
+  },
+  {
+   "text": "Он берёт её за руку.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Теперь рука всегда занята. Так легче.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 0
+}

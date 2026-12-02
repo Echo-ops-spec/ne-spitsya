@@ -1,0 +1,75 @@
+{
+ "id": "015",
+ "title": "Он пишет другу. Два года без ответа. #shorts",
+ "description": "Доставлено. Не прочитано.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #побратимы #грустныйэдит #shorts",
+ "source_idea": "people who keep texting a dead friend's number; veterans remembering fallen friends (Military Times 'Remember them') — situation only; new man, night chat, snow",
+ "lines": [
+  {
+   "text": "Каждую ночь он открывает один и тот же чат.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Последнее сообщение от друга: скоро увидимся.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Через день друга не стало.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он пишет: сегодня снег. Ты бы смеялся.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Доставлено. Не прочитано.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Ответь. Хоть точкой.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Номер давно бы отключили. Он платит за него сам.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

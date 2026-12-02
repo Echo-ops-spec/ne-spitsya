@@ -1,0 +1,82 @@
+{
+ "id": "014",
+ "title": "Сосед жжёт листья. Он закрывает все окна. #shorts",
+ "description": "Для всех это просто дым. Для него — нет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #память #грустныйэдит #shorts",
+ "source_idea": "smell as a trauma trigger — smoke/burning brings veterans back (veterans' accounts on olfaction & PTSD, Stanford 'State of the Human: Returning Home') — situation only; new man, autumn yard, wife",
+ "lines": [
+  {
+   "text": "Осень. Сосед во дворе жжёт листья.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Дым ползёт через открытую форточку.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "И он снова там. Где горело всё.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он закрывает окна. Все до одного.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Жена говорит: пахнет осенью.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Нет. Пахнет тем днём.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Для всех это просто дым.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Для него — нет.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 1
+}
