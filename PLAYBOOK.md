@@ -35,3 +35,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 013 | Хлопок на остановке. Рука ищет ремень. | hand reaching for a weapon no longer there; startle at bangs (NPR "Returned combat veteran: anxiety trumps logic") | 3F4bLIqOCCs | scheduled 2026-12-03 04:00 Riga |
 | 014 | Сосед жжёт листья. Он закрывает все окна. | smell of smoke as a trauma trigger (veteran accounts on olfaction & PTSD; Stanford "Returning Home") | 0_OFGt-qPHo | scheduled 2026-12-03 12:00 Riga |
 | 015 | Он пишет другу. Два года без ответа. | texting a dead friend's number; remembering fallen friends (Military Times "Remember them") | 968GD25mbkE | scheduled 2026-12-03 20:00 Riga |
+| 016 | Он сидит за ужином. Но его там нет. | physically present but mentally absent with family (Veteran Voices SITREP "Why being physically present isn't enough") | r6-cfP7wOLY | private, awaiting approval |
+| 017 | Коллега злится на принтер. Он молчит. | civilian work complaints feel unreal after war (re-entry memoirs, e.g. "Re-Entry: Surviving Life After War") | r96-4FbOh7w | private, awaiting approval |
+| 018 | Без двадцати четыре. Его смена. | body keeps the old night-watch schedule, waking at the same hour (Drive On podcast, veteran sleep accounts) | aF1ddGglrgM | private, awaiting approval |
