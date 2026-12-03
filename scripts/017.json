@@ -1,0 +1,82 @@
+{
+ "id": "017",
+ "title": "Коллега злится на принтер. Он молчит. #shorts",
+ "description": "Он завидует тем, для кого принтер — это беда.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #грустныйэдит #shorts",
+ "source_idea": "returning to civilian work, everyday complaints feel unreal after war (veteran memoirs on re-entry, e.g. 'Re-Entry: Surviving Life After War') — situation only; new man, office, printer",
+ "lines": [
+  {
+   "text": "Новая работа. Обычный офис.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Коллега кричит: принтер опять сломался, катастрофа.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "А он помнит, как выглядит катастрофа.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он молча чинит бумагу в лотке.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Спасибо, ты спас мне день.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Хорошо, что твой день так легко спасти.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Он не злится на них.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он им немного завидует.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

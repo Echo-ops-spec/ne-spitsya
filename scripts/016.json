@@ -1,0 +1,82 @@
+{
+ "id": "016",
+ "title": "Он сидит за ужином. Но его там нет. #shorts",
+ "description": "Папа, ты где? — Здесь. Почти.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #грустныйэдит #shorts",
+ "source_idea": "being physically present but mentally absent with family (Veteran Voices SITREP: 'Why being physically present isn't enough') — situation only; new man, kitchen, daughter, soup",
+ "lines": [
+  {
+   "text": "Вечер. Вся семья за столом.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Дочь рассказывает про школу. Он кивает.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "А сам слушает рацию, которой нет.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Папа, ты где?",
+   "ls": 1.22,
+   "pause": 0.4,
+   "gap": true
+  },
+  {
+   "text": "Здесь. Почти.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Вернись. Хотя бы на ужин.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Он откладывает ложку и спрашивает: а дальше что было?",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Она улыбается. Сегодня он пришёл раньше.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

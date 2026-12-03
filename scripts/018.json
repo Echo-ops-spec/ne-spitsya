@@ -1,0 +1,82 @@
+{
+ "id": "018",
+ "title": "Без двадцати четыре. Его смена. #shorts",
+ "description": "Город спит. Кто-то должен не спать.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #грустныйэдит #shorts",
+ "source_idea": "body keeps the old night-watch schedule; waking at the same hour every night after deployment (veteran accounts on sleep after service, Drive On podcast) — situation only; new man, apartment window, winter city",
+ "lines": [
+  {
+   "text": "Каждую ночь он просыпается в три сорок.",
+   "ls": 1.22,
+   "pause": 0.4
+  },
+  {
+   "text": "Без будильника. Минута в минуту.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Там в это время начиналась его смена.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он встаёт и подходит к окну.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Фонари. Пустая улица. Снег.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Всё тихо. Можешь спать.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Он стоит ещё час. Просто на всякий случай.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Город спит. Потому что кто-то не спит.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
