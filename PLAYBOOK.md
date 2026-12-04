@@ -38,3 +38,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 016 | Он сидит за ужином. Но его там нет. | physically present but mentally absent with family (Veteran Voices SITREP "Why being physically present isn't enough") | r6-cfP7wOLY | scheduled 2026-12-04 04:00 Riga |
 | 017 | Коллега злится на принтер. Он молчит. | civilian work complaints feel unreal after war (re-entry memoirs, e.g. "Re-Entry: Surviving Life After War") | r96-4FbOh7w | scheduled 2026-12-04 12:00 Riga |
 | 018 | Без двадцати четыре. Его смена. | body keeps the old night-watch schedule, waking at the same hour (Drive On podcast, veteran sleep accounts) | aF1ddGglrgM | scheduled 2026-12-04 20:00 Riga |
+| 019 | Пёс будит его в три ночи. Каждый раз. | PTSD service dogs waking veterans from nightmares (K9s For Warriors stories) | Im3d7mcNUuw | private, awaiting user OK |
+| 020 | Отец друга спросил: «Он мучился?» | survivor's guilt, visiting a fallen friend's family (Wounded Warrior Project "The Reality of Survivor's Guilt") | PM3m-p3XfZI | private, awaiting user OK |
+| 021 | В городе он не спит. В лесу — спит. | finding quiet in the wilderness after war (PBS NewsHour "The wilderness after war") | 8pfoiAnpVi0 | private, awaiting user OK |
