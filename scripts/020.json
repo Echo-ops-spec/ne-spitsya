@@ -1,0 +1,85 @@
+{
+ "id": "020",
+ "title": "Отец друга спросил: «Он мучился?» #shorts",
+ "description": "Иногда правда — это то, что нельзя сказать вслух.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #память #друг #грустныйэдит #shorts",
+ "source_idea": "survivor's guilt; visiting the family of a fallen friend (Wounded Warrior Project 'Two Veterans, One Battle: The Reality of Survivor's Guilt', 'The guilt of a gold star friend') — situation only; new man, a friend's old father, a village kitchen, winter",
+ "lines": [
+  {
+   "text": "Он долго стоял у калитки.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Отец друга открыл сам.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Скажи... он мучился?",
+   "ls": 1.35,
+   "pause": 0.5,
+   "gap": true,
+   "pitch": 0.87
+  },
+  {
+   "text": "Нет. Всё было быстро.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Я не знаю. Меня там не было.",
+   "ls": 1.22,
+   "pause": 0.35,
+   "inner": true
+  },
+  {
+   "text": "Я опоздал на одну минуту.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Старик кивнул и поставил чайник.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "И налил ему чай в кружку сына.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

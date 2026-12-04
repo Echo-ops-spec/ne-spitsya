@@ -1,0 +1,89 @@
+{
+ "id": "019",
+ "title": "Пёс будит его в три ночи. Каждый раз. #shorts",
+ "description": "Он думал, что спасает собаку. Вышло наоборот.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #собака #грустныйэдит #shorts",
+ "source_idea": "PTSD service dogs that wake veterans from nightmares (K9s For Warriors stories) — situation only; new man, a stray dog from the garages, no training, a small apartment",
+ "lines": [
+  {
+   "text": "Осенью он подобрал пса у гаражей.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Худого. Без имени.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ночью ему снова снится поле.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Он дёргается. Зубы сжаты.",
+   "ls": 1.22,
+   "pause": 0.4,
+   "gap": true
+  },
+  {
+   "text": "Мокрый нос тычется в ладонь.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Я здесь. Ты дома.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Никто его этому не учил.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он думал, что спас собаку.",
+   "ls": 1.3,
+   "pause": 0.4
+  },
+  {
+   "text": "Оказалось — наоборот.",
+   "ls": 1.35,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7,
+    8
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}

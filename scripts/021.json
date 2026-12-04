@@ -1,0 +1,83 @@
+{
+ "id": "021",
+ "title": "В городе он не спит. В лесу — спит. #shorts",
+ "description": "Деревья не задают вопросов.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #лес #грустныйэдит #shorts",
+ "source_idea": "veterans finding quiet in the wilderness after war (PBS NewsHour 'The wilderness after war') — situation only; new man, a car parked at the edge of a forest, autumn rain",
+ "lines": [
+  {
+   "text": "В городе он не спит третью неделю.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Машины. Сирены. Соседи за стеной.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "В пятницу он просто сел в машину.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Ехал, пока не кончился асфальт.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Лес. Дождь по крыше. Никого.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Тут никто не спросит, как там было.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "inner": true
+  },
+  {
+   "text": "Он откинул сиденье и закрыл глаза.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Впервые за месяц он проспал до утра.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
