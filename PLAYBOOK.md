@@ -41,6 +41,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 019 | Пёс будит его в три ночи. Каждый раз. | PTSD service dogs waking veterans from nightmares (K9s For Warriors stories) | Im3d7mcNUuw | scheduled 2026-12-05 04:00 Riga |
 | 020 | Отец друга спросил: «Он мучился?» | survivor's guilt, visiting a fallen friend's family (Wounded Warrior Project "The Reality of Survivor's Guilt") | PM3m-p3XfZI | scheduled 2026-12-05 12:00 Riga |
 | 021 | В городе он не спит. В лесу — спит. | finding quiet in the wilderness after war (PBS NewsHour "The wilderness after war") | 8pfoiAnpVi0 | scheduled 2026-12-05 20:00 Riga |
-| 022 | Ему дали сына. Он боится его держать. | holding a newborn for the first time after deployment (Military OneSource "Reunion and Reintegration Stories") | Gam_-KlvoJs | private, awaiting yes |
-| 023 | Первый снег. Он идёт только по следам. | winter/snow bringing back deployment memories (Military.com winter & PTSD; SOFREP "Memories from the cold") | 6JMWeOwbBMs | private, awaiting yes |
-| 024 | Сорок лет он молчал. Внук спросил. | old veteran silent about the war for decades (AP "Vietnam vet carries PTSD in silence") | 69WbNaLKHqk | private, awaiting yes |
+| 022 | Ему дали сына. Он боится его держать. | holding a newborn for the first time after deployment (Military OneSource "Reunion and Reintegration Stories") | Gam_-KlvoJs | scheduled 2026-12-09 20:00 Riga |
+| 023 | Первый снег. Он идёт только по следам. | winter/snow bringing back deployment memories (Military.com winter & PTSD; SOFREP "Memories from the cold") | 6JMWeOwbBMs | scheduled 2026-12-10 04:00 Riga |
+| 024 | Сорок лет он молчал. Внук спросил. | old veteran silent about the war for decades (AP "Vietnam vet carries PTSD in silence") | 69WbNaLKHqk | scheduled 2026-12-10 12:00 Riga |
