@@ -1,0 +1,84 @@
+{
+ "id": "024",
+ "title": "Сорок лет он молчал. Внук спросил. #shorts",
+ "description": "Иногда нужно, чтобы кто-то просто спросил.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #дед #внук #память #грустныйэдит #shorts",
+ "source_idea": "an old veteran who kept silent about the war for decades (AP 'Vietnam vet carries PTSD in silence') — situation only; new man, grandfather, an old photo found by a grandson",
+ "lines": [
+  {
+   "text": "Внук нашёл в шкафу старую фотографию.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Спросил, кто стоит рядом с дедом.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сорок лет он отвечал: «Служили вместе».",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Сегодня он снял очки и сел.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Это Сашка. Он меня вынес.",
+   "ls": 1.38,
+   "pause": 0.45,
+   "pitch": 0.87,
+   "gap": true
+  },
+  {
+   "text": "А сам... не дошёл.",
+   "ls": 1.4,
+   "pause": 0.55,
+   "pitch": 0.87
+  },
+  {
+   "text": "Внук молчал. Дед тоже.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Сорок лет он ждал, чтобы кто-то просто спросил.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

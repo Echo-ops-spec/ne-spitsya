@@ -1,0 +1,83 @@
+{
+ "id": "022",
+ "title": "Ему дали сына. Он боится его держать. #shorts",
+ "description": "Эти руки помнят другой вес.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #отец #сын #грустныйэдит #shorts",
+ "source_idea": "holding a newborn for the first time after deployment (Military OneSource 'Reunion and Reintegration Stories') — situation only; new man, winter maternity ward",
+ "lines": [
+  {
+   "text": "Роддом. Коридор пахнет хлоркой.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он вернулся всего неделю назад.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Медсестра протягивает ему свёрток.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Эти руки помнят совсем другой вес.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Он боится сжать слишком сильно.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Сын открывает глаза. И не плачет.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он держит его, как самое хрупкое на свете.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Впервые за год его руки не дрожат.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

@@ -1,0 +1,89 @@
+{
+ "id": "023",
+ "title": "Первый снег. Он идёт только по следам. #shorts",
+ "description": "Под снегом здесь — только трава.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #снег #грустныйэдит #shorts",
+ "source_idea": "winter and snow bringing back deployment memories (Military.com on winter & PTSD, SOFREP 'Memories from the cold') — situation only; new man, a village yard with his son, first snow",
+ "lines": [
+  {
+   "text": "Ночью выпал первый снег.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Двор белый. Ни одного следа.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сосед с утра протоптал тропинку.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он идёт только по ней. Шаг в шаг.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там нельзя было ступать туда, где никто не прошёл.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Сын бежит прямо по целому снегу.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он чуть не крикнул: «Стой!»",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Под снегом здесь — только трава.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 6
+}
