@@ -1,0 +1,89 @@
+{
+ "id": "025",
+ "title": "Он не может рассказать. Поэтому играет. #shorts",
+ "description": "Иногда песня говорит то, что не может он.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #гитара #грустныйэдит #shorts",
+ "source_idea": "a veteran who could not talk about the war but could express it through music (VA Houston 'Where Words Can't: How Music Brought a Veteran Home') — situation only; new man, his wife, an old guitar at night",
+ "lines": [
+  {
+   "text": "Жена спрашивает, что там было.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он открывает рот. И закрывает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ночью он достаёт старую гитару.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Три аккорда. Тихо, чтобы никого не разбудить.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там было вот так. Только громче.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Утром жена говорит: «Я слышала».",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Это было про них?» Он кивает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Иногда песня говорит то, что не может он.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
