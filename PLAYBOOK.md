@@ -44,3 +44,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 022 | Ему дали сына. Он боится его держать. | holding a newborn for the first time after deployment (Military OneSource "Reunion and Reintegration Stories") | Gam_-KlvoJs | scheduled 2026-12-09 20:00 Riga |
 | 023 | Первый снег. Он идёт только по следам. | winter/snow bringing back deployment memories (Military.com winter & PTSD; SOFREP "Memories from the cold") | 6JMWeOwbBMs | scheduled 2026-12-10 04:00 Riga |
 | 024 | Сорок лет он молчал. Внук спросил. | old veteran silent about the war for decades (AP "Vietnam vet carries PTSD in silence") | 69WbNaLKHqk | scheduled 2026-12-10 12:00 Riga |
+| 025 | Он не может рассказать. Поэтому играет. | veteran who can't talk about the war but expresses it through music (VA Houston "Where Words Can't: How Music Brought a Veteran Home") | i7T4DByJN9s | private, awaiting yes |
+| 026 | Жена будит его из дверей. Не касаясь. | partner learns to wake a veteran from a distance, not by touch (2026 book on combat PTSD & families, Fox Carolina) | clPIUdat850 | private, awaiting yes |
+| 027 | Он засмеялся. Впервые за год. | gradual healing, first small signs of return (WYSO Veterans' Voices "Gradual healing, coming home") | pfH6wpJEWxg | private, awaiting yes |
