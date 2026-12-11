@@ -47,3 +47,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 025 | Он не может рассказать. Поэтому играет. | veteran who can't talk about the war but expresses it through music (VA Houston "Where Words Can't: How Music Brought a Veteran Home") | i7T4DByJN9s | scheduled 2026-12-10 20:00 Riga |
 | 026 | Жена будит его из дверей. Не касаясь. | partner learns to wake a veteran from a distance, not by touch (2026 book on combat PTSD & families, Fox Carolina) | clPIUdat850 | scheduled 2026-12-11 04:00 Riga |
 | 027 | Он засмеялся. Впервые за год. | gradual healing, first small signs of return (WYSO Veterans' Voices "Gradual healing, coming home") | pfH6wpJEWxg | scheduled 2026-12-11 12:00 Riga |
+| 028 | Все считают до двенадцати. Он — молчит. | holidays hit veterans harder; celebrations bring back memories (Make the Connection "Help for handling the holidays") | Ja_S__ThI1w | uploaded private 2026-12-11, waiting for yes |
+| 029 | Сумка оттуда. Год он её не открывал. | bag/gear from service kept untouched for years (Military Times "23 things veterans may carry for life") | 5u7c8TZFMUQ | uploaded private 2026-12-11, waiting for yes |
+| 030 | Он съел суп за две минуты. Как там. | eating very fast long after service (Military Times "23 things veterans may carry for life") | 4YNKfj26zeE | uploaded private 2026-12-11, waiting for yes |
