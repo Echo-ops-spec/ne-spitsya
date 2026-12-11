@@ -1,0 +1,90 @@
+{
+ "id": "030",
+ "title": "Он съел суп за две минуты. Как там. #shorts",
+ "description": "Тут никто не отнимет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #мама #грустныйэдит #shorts",
+ "source_idea": "eating very fast long after service (Military Times '23 things veterans may carry for life') — situation only; new man, his mother, a kitchen",
+ "lines": [
+  {
+   "text": "Мама поставила суп. Его любимый.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он съел всё за две минуты.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Все ещё дуют на ложки. А его тарелка пустая.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Там ешь быстро. Не знаешь, успеешь ли.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Мама молча наливает ещё.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Ешь медленно, сынок. Тут никто не отнимет».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он берёт ложку. Медленно.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "И впервые чувствует вкус.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

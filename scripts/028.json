@@ -1,0 +1,90 @@
+{
+ "id": "028",
+ "title": "Все считают до двенадцати. Он — молчит. #shorts",
+ "description": "Год начинается не с курантов. С руки под столом.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #новыйгод #грустныйэдит #shorts",
+ "source_idea": "holidays hit veterans harder; celebrations bring back memories (Make the Connection 'Help for handling the holidays') — situation only; new man, his wife, a New Year's table, a countdown",
+ "lines": [
+  {
+   "text": "Тридцать первое. Вся семья за столом.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Все встают и считают вслух. Десять. Девять.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "А он помнит другой счёт. Тоже хором.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Там после нуля никто не кричал «ура».",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Жена находит его руку. Под столом.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Ноль!» Все обнимаются.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он обнимает её последней. И дольше всех.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Год начинается не с курантов. С её руки.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}

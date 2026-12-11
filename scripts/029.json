@@ -1,0 +1,90 @@
+{
+ "id": "029",
+ "title": "Сумка оттуда. Год он её не открывал. #shorts",
+ "description": "Ещё не сейчас. Но уже ближе.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #память #грустныйэдит #shorts",
+ "source_idea": "veterans keep the bag/gear from service untouched for years (Military Times '23 things veterans may carry for life') — situation only; new man, his mother, a closet",
+ "lines": [
+  {
+   "text": "В шкафу стоит его сумка. Оттуда.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Год прошёл. Он её не открыл.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Мама хотела постирать. Он сказал: «Не трогай».",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Там пахнет теми, кого больше нет.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true,
+   "gap": true
+  },
+  {
+   "text": "Ночью он садится рядом. Расстёгивает молнию.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Пахнет пылью. Чужим солнцем.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он застёгивает обратно. Медленно.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Ещё не сейчас. Но уже ближе.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
