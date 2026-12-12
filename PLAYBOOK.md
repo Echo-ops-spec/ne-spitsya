@@ -50,6 +50,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 028 | Все считают до двенадцати. Он — молчит. | holidays hit veterans harder; celebrations bring back memories (Make the Connection "Help for handling the holidays") | Ja_S__ThI1w | scheduled 2026-12-11 20:00 Riga |
 | 029 | Сумка оттуда. Год он её не открывал. | bag/gear from service kept untouched for years (Military Times "23 things veterans may carry for life") | 5u7c8TZFMUQ | scheduled 2026-12-12 04:00 Riga |
 | 030 | Он съел суп за две минуты. Как там. | eating very fast long after service (Military Times "23 things veterans may carry for life") | 4YNKfj26zeE | scheduled 2026-12-12 12:00 Riga |
-| 031 | «Ну расскажи, как там!» Он вышел на балкон. | people want his war stories or tell him their own (Matt Young, "End of Active Service") | -8wnPFc-0AY | private, awaiting yes |
-| 032 | Гроза ночью. Дочка пришла к нему. | thunderstorms/flashes as sensory triggers (Wounded Warrior Project "Manage Sensory Overload and Triggers") | DcJbwjfCSLw | private, awaiting yes |
-| 033 | Утром он бреется. И не узнаёт себя. | not recognizing himself after coming back, learning to accept himself (Make the Connection "learned to love himself again") | r6CrwpI95ss | private, awaiting yes |
+| 031 | «Ну расскажи, как там!» Он вышел на балкон. | people want his war stories or tell him their own (Matt Young, "End of Active Service") | -8wnPFc-0AY | scheduled 2026-12-12 20:00 Riga |
+| 032 | Гроза ночью. Дочка пришла к нему. | thunderstorms/flashes as sensory triggers (Wounded Warrior Project "Manage Sensory Overload and Triggers") | DcJbwjfCSLw | scheduled 2026-12-13 04:00 Riga |
+| 033 | Утром он бреется. И не узнаёт себя. | not recognizing himself after coming back, learning to accept himself (Make the Connection "learned to love himself again") | r6CrwpI95ss | scheduled 2026-12-13 12:00 Riga |
