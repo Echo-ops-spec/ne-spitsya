@@ -1,0 +1,90 @@
+{
+ "id": "033",
+ "title": "Утром он бреется. И не узнаёт себя. #shorts",
+ "description": "«Ну привет. Давно не виделись».\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #зеркало #грустныйэдит #shorts",
+ "source_idea": "not recognizing himself after coming back, slowly learning to accept himself again (Make the Connection 'Army veteran describes how he learned to love himself again') — situation only; new man, his mother, a bathroom mirror",
+ "lines": [
+  {
+   "text": "Утро. Он бреется у зеркала.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Лицо то же. А глаза — нет.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Будто оттуда смотрит кто-то старше.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Тот парень остался там. А этот — кто?",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Мама за дверью: «Ты похудел, сынок».",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Нормально, мам». Он смывает пену.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Смотрит ещё раз. Дольше.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "«Ну привет, — говорит он себе. — Давно не виделись»",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

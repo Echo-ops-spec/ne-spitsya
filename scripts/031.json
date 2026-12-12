@@ -1,0 +1,90 @@
+{
+ "id": "031",
+ "title": "«Ну расскажи, как там!» Он вышел на балкон. #shorts",
+ "description": "Свои истории он рассказывает только тем, кого нет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #семья #грустныйэдит #shorts",
+ "source_idea": "people want to hear his war stories or tell him their own (Matt Young, novel 'End of Active Service', Kirkus review) — situation only; new man, an uncle's birthday, a balcony",
+ "lines": [
+  {
+   "text": "День рождения дяди. Полный стол. Шум.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "«Ну расскажи, как там было! Ты же герой».",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Все замолкают. Ждут.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Как рассказать про запах. Про тишину после.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Дядя хлопает по плечу: «Я вот тоже служил...»",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "И сорок минут рассказывает про казарму.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он кивает. Потом тихо выходит на балкон.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Свои истории он рассказывает только тем, кого нет.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

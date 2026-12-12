@@ -1,0 +1,90 @@
+{
+ "id": "032",
+ "title": "Гроза ночью. Дочка пришла к нему. #shorts",
+ "description": "Он говорит ей. Но слушает сам.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #дочь #гроза #грустныйэдит #shorts",
+ "source_idea": "thunderstorms and sudden flashes as sensory triggers (Wounded Warrior Project 'Tips for Veterans to Manage Sensory Overload and Triggers') — situation only; new man, his small daughter, a night storm",
+ "lines": [
+  {
+   "text": "Ночью началась гроза.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Вспышка. Он уже сидит. Считает секунды.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Раз. Два. Гром.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Там после вспышки не было грома. Было хуже.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Дверь скрипнула. Дочка, босиком, в слезах.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Папа, мне страшно».",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он обнимает её. «Это просто гроза. Слышишь? Просто гроза».",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Он говорит ей. Но слушает сам.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 1
+}
