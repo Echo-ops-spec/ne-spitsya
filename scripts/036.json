@@ -1,0 +1,95 @@
+{
+ "id": "036",
+ "title": "«Пап, пусть гирлянда мигает». #shorts",
+ "description": "Он смотрит на неё, а не на огни.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #дочь #новыйгод #грустныйэдит #shorts",
+ "source_idea": "holiday lights and decorations as a quiet trigger in the first winters home (AARP 'Christmas Past: Troops who spent the holiday at war'; holiday stories told by veterans) — situation only; new man, his daughter, a tree garland",
+ "lines": [
+  {
+   "text": "Декабрь. Дочка наряжает ёлку.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Гирлянду он ставит на ровный свет.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Мигающий свет — это вспышки. Там.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Только не мигай. Только не сейчас.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "«Пап, ну пусть мигает. Так красивее».",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он смотрит на неё. И нажимает кнопку.",
+   "ls": 1.22,
+   "pause": 0.55
+  },
+  {
+   "text": "Огни бегут. Сердце бьётся чаще.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Она смеётся. Он смотрит на неё, а не на огни.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 5
+}

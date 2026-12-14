@@ -1,0 +1,83 @@
+{
+ "id": "035",
+ "title": "Три часа ночи. Он берёт трубку с первого гудка. #shorts",
+ "description": "Иногда спасает просто то, что кто-то взял трубку.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #братство #грустныйэдит #shorts",
+ "source_idea": "veteran who always keeps his phone on at night to be 'the one who picks up' for buddies (militaryexperience.org 'The one who picks up') — situation only; new man, a night call, silence on the line",
+ "lines": [
+  {
+   "text": "Телефон у него всегда на громком.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Даже ночью. Особенно ночью.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Три часа. Звонит тот, с кем служили.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "«Не спится. Извини». — «Я тоже. Говори».",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Там я прикрывал тебе спину. Здесь — тоже.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Они молчат в трубку двадцать минут.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Иногда спасает просто то, что кто-то взял трубку.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

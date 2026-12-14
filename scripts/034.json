@@ -1,0 +1,83 @@
+{
+ "id": "034",
+ "title": "Он не курит. Но носит зажигалку. #shorts",
+ "description": "Будто друг просто вышел покурить.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #друг #грустныйэдит #shorts",
+ "source_idea": "carrying a small object of a fallen friend in your pocket for years (Military Times 'He lived 3 doors down in the barracks. I carry his ghost in my pocket') — situation only; new man, an old lighter, a balcony",
+ "lines": [
+  {
+   "text": "Он не курит. Но носит зажигалку.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Старую, с царапиной на боку.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Её хозяин курил за двоих. И смеялся громче всех.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Я ведь говорил ему: бросай, вредно.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Иногда ночью он выходит на балкон.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Щелчок. Огонёк. Минута тишины.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ему кажется — друг просто вышел покурить.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
