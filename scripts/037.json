@@ -1,0 +1,95 @@
+{
+ "id": "037",
+ "title": "Он не спит. Он ходит. До утра. #shorts",
+ "description": "Она не спрашивает. Она просто ждёт.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #бессонница #грустныйэдит #shorts",
+ "source_idea": "walking for hours/miles to quiet the head after war (PBS NewsHour 'Vets walk 2,700 miles to call attention to post-war trauma') — situation only; new man, night streets of a small town, wife waiting",
+ "lines": [
+  {
+   "text": "Три часа ночи. Он снова надевает ботинки.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Жена не спрашивает. Она уже знает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он идёт по пустым улицам. Круг за кругом.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Там шли сутками. Шаг, шаг. Не думать.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Дома стены слишком близко. На улице — легче.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "К шести он возвращается. Ноги гудят.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "В окне горит свет.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Она не спала. Она ждала его.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}
