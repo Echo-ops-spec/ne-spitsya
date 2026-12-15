@@ -59,6 +59,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 037 | Он не спит. Он ходит. До утра. | walking for hours at night to quiet the head after war (PBS NewsHour "Vets walk 2,700 miles to call attention to post-war trauma") | UUTThpZ_8kY | scheduled 2026-12-15 20:00 Riga |
 | 038 | Семья за столом. Он считает всех. | former leader still counting "his people" at home (PBS NewsHour "What it means to lead men in war and then return home") | -JOKVRBpcaM | scheduled 2026-12-16 04:00 Riga |
 | 039 | Кружки теперь на другой полке. | stranger in his own home; family learned to live without him (PBS "Stranger at Home"; NPR "When We Get Home") | i2bhoVaCwRY | scheduled 2026-12-16 12:00 Riga |
-| 040 | Сын спрятался за маму. От него. | veteran comes home estranged from his young son (film "American Solitaire", Military Times 2026) | T5V6oagqwvM | private, awaiting yes |
-| 041 | Там спали вдесятером. Здесь он один. | missing the closeness of the unit; loneliness in calm civilian life (Sebastian Junger, "Tribe") | NGDcE7rZtDM | private, awaiting yes |
-| 042 | Там он командовал. Мама говорит: надень шапку. | homecoming feels like becoming a child again after responsibility at war (Junger, Military Times 2023) | d0HaKKMn4ek | private, awaiting yes |
+| 040 | Сын спрятался за маму. От него. | veteran comes home estranged from his young son (film "American Solitaire", Military Times 2026) | T5V6oagqwvM | scheduled 2026-12-16 20:00 Riga |
+| 041 | Там спали вдесятером. Здесь он один. | missing the closeness of the unit; loneliness in calm civilian life (Sebastian Junger, "Tribe") | NGDcE7rZtDM | scheduled 2026-12-17 04:00 Riga |
+| 042 | Там он командовал. Мама говорит: надень шапку. | homecoming feels like becoming a child again after responsibility at war (Junger, Military Times 2023) | d0HaKKMn4ek | scheduled 2026-12-17 12:00 Riga |
