@@ -1,0 +1,84 @@
+{
+ "id": "042",
+ "title": "Там он командовал. Мама говорит: надень шапку. #shorts",
+ "description": "Для неё он всегда будет мальчиком. И, может, это правильно.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #мама #дом #грустныйэдит #shorts",
+ "source_idea": "coming home feels like being a child again after responsibility at war (Sebastian Junger on homecoming, Military Times 2023) — situation only; new man, mother's flat, winter",
+ "lines": [
+  {
+   "text": "Он приехал к маме. Она накрыла стол.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "«Ешь. Ты такой худой».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там у него было двенадцать человек.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он решал, кто идёт первым.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "В прихожей мама протягивает шапку.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "«Надень. Холодно».",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он хотел сказать, что он уже взрослый.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Но молча надел шапку. И обнял её.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

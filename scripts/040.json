@@ -1,0 +1,89 @@
+{
+ "id": "040",
+ "title": "Сын спрятался за маму. От него. #shorts",
+ "description": "Его не было слишком долго. Теперь он учится быть папой заново.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #сын #отец #грустныйэдит #shorts",
+ "source_idea": "veteran comes home estranged from his young son (film 'American Solitaire', Military Times 2026) — situation only; new man, rainy autumn yard, paper boats",
+ "lines": [
+  {
+   "text": "Он вернулся осенью. Сын спрятался за маму.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Ему было три, когда он уехал. Теперь пять.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Для сына он чужой высокий дядя.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он не лезет обниматься. Он ждёт.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Во дворе лужи. Он складывает бумажный кораблик.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Молча пускает его по воде.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Через минуту рядом садится сын.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "«Пап, а сделай ещё».",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": "HOME"
+  }
+ ],
+ "flash_after_line": null
+}

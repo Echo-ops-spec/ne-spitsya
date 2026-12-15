@@ -1,0 +1,85 @@
+{
+ "id": "041",
+ "title": "Там спали вдесятером. Здесь он один. #shorts",
+ "description": "Тишина пустой комнаты громче любого шума.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #бессонница #братья #грустныйэдит #shorts",
+ "source_idea": "missing the closeness of the unit; loneliness in comfortable civilian life (Sebastian Junger, 'Tribe'; Military Times 2023) — situation only; new man, quiet flat, children's room",
+ "lines": [
+  {
+   "text": "У него своя комната. Тёплая. Тихая.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он лежит и не может уснуть.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там спали вдесятером. Кто-то храпел. Кто-то кашлял.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Слышишь дыхание — значит, все живы.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "А здесь — только часы на стене.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Он встаёт и открывает дверь в детскую.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Слушает, как дышат дети.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Все живы. Теперь можно спать.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6,
+    7
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}
