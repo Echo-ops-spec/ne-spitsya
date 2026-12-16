@@ -62,3 +62,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 040 | Сын спрятался за маму. От него. | veteran comes home estranged from his young son (film "American Solitaire", Military Times 2026) | T5V6oagqwvM | scheduled 2026-12-16 20:00 Riga |
 | 041 | Там спали вдесятером. Здесь он один. | missing the closeness of the unit; loneliness in calm civilian life (Sebastian Junger, "Tribe") | NGDcE7rZtDM | scheduled 2026-12-17 04:00 Riga |
 | 042 | Там он командовал. Мама говорит: надень шапку. | homecoming feels like becoming a child again after responsibility at war (Junger, Military Times 2023) | d0HaKKMn4ek | scheduled 2026-12-17 12:00 Riga |
+| 043 | Дочка шепчет «спокойной ночи». Он не слышит. | tinnitus / damaged hearing after war (WHYY "Off the battlefield, many veterans face a new foe: damaged hearing") | VP6F3exvb_k | private, awaiting yes |
+| 044 | Он приехал домой. И час сидит в машине. | sitting in the car outside home, unable to go in (films about returning home, "Thank You for Your Service", NPR 2017) | N5ZusZfiKGQ | private, awaiting yes |
+| 045 | Третья тетрадь. Жена её не читает. | writing at night what he can't say aloud (Stars and Stripes 2026 "Veteran authors tell personal stories") | rjWoTLYQjw4 | private, awaiting yes |
