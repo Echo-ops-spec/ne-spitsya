@@ -1,0 +1,72 @@
+{
+ "id": "044",
+ "title": "Он приехал домой. И час сидит в машине. #shorts",
+ "description": "Дома ждут. Он знает. Просто ещё пять минут.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #дом #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran sitting in the car outside his own home, unable to go in (films about returning home, e.g. 'Thank You for Your Service', NPR 2017) — situation only; new man, evening parking under his windows",
+ "lines": [
+  {
+   "text": "Он паркуется под своими окнами.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "На кухне горит свет. Там ждут.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он глушит мотор. И не выходит.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Здесь никто не спросит, как он.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Здесь можно не улыбаться.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Телефон: «Ты где?»",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он пишет: «Паркуюсь». Хотя стоит уже час.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1,
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "HOME"
+  }
+ ],
+ "flash_after_line": null
+}

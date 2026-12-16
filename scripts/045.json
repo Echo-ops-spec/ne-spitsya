@@ -1,0 +1,84 @@
+{
+ "id": "045",
+ "title": "Третья тетрадь. Жена её не читает. #shorts",
+ "description": "Иногда то, что нельзя сказать, можно написать.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #жена #тетрадь #грустныйэдит #shorts",
+ "source_idea": "veterans writing what they can't say aloud (Stars and Stripes 2026 'Veteran authors tell personal stories') — situation only; new man, kitchen at night, notebook",
+ "lines": [
+  {
+   "text": "Три часа ночи. Он сидит на кухне с тетрадью.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Пишет то, что не может сказать вслух.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Про ту дорогу. Про того парня.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Про то, что он тогда не успел.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Утром он прячет тетрадь в ящик.",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Жена знает, где она. Но не открывает.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Тетрадь уже третья.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "А на столе каждое утро — новая ручка.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6,
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
