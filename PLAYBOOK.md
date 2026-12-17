@@ -65,6 +65,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 043 | Дочка шепчет «спокойной ночи». Он не слышит. | tinnitus / damaged hearing after war (WHYY "Off the battlefield, many veterans face a new foe: damaged hearing") | VP6F3exvb_k | scheduled 2026-12-17 20:00 Riga |
 | 044 | Он приехал домой. И час сидит в машине. | sitting in the car outside home, unable to go in (films about returning home, "Thank You for Your Service", NPR 2017) | N5ZusZfiKGQ | scheduled 2026-12-18 04:00 Riga |
 | 045 | Третья тетрадь. Жена её не читает. | writing at night what he can't say aloud (Stars and Stripes 2026 "Veteran authors tell personal stories") | rjWoTLYQjw4 | scheduled 2026-12-18 12:00 Riga |
-| 046 | Не спится. Он идёт в гараж. Строгать. | woodworking shops giving veterans a new mission (NHPR 2026-12-03 "Woodworking shops are giving veterans a new mission") | 4lhRcyE2o1g | uploaded private, awaiting yes |
-| 047 | Медаль лежит в ящике. Под носками. | medals hidden away for decades (NBC "Once hidden in shame, Vietnam medals shine") | G08h0XChiu4 | uploaded private, awaiting yes |
-| 048 | Он вернулся. А города, который он помнил, нет. | returning men found the place they knew had disappeared (David Nasaw, "The Wounded Generation") | 9yhb1iTn-R4 | uploaded private, awaiting yes |
+| 046 | Не спится. Он идёт в гараж. Строгать. | woodworking shops giving veterans a new mission (NHPR 2026-12-03 "Woodworking shops are giving veterans a new mission") | 4lhRcyE2o1g | scheduled 2026-12-18 20:00 Riga |
+| 047 | Медаль лежит в ящике. Под носками. | medals hidden away for decades (NBC "Once hidden in shame, Vietnam medals shine") | G08h0XChiu4 | scheduled 2026-12-19 04:00 Riga |
+| 048 | Он вернулся. А города, который он помнил, нет. | returning men found the place they knew had disappeared (David Nasaw, "The Wounded Generation") | 9yhb1iTn-R4 | scheduled 2026-12-19 12:00 Riga |
