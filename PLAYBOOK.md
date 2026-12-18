@@ -68,3 +68,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 046 | Не спится. Он идёт в гараж. Строгать. | woodworking shops giving veterans a new mission (NHPR 2026-12-03 "Woodworking shops are giving veterans a new mission") | 4lhRcyE2o1g | scheduled 2026-12-18 20:00 Riga |
 | 047 | Медаль лежит в ящике. Под носками. | medals hidden away for decades (NBC "Once hidden in shame, Vietnam medals shine") | G08h0XChiu4 | scheduled 2026-12-19 04:00 Riga |
 | 048 | Он вернулся. А города, который он помнил, нет. | returning men found the place they knew had disappeared (David Nasaw, "The Wounded Generation") | 9yhb1iTn-R4 | scheduled 2026-12-19 12:00 Riga |
+| 049 | Дома руки дрожат. На реке — нет. | fishing/the river as a quiet remedy after war (film "Mend the Line") | qNrpmbMD-g8 | private, awaiting yes |
+| 050 | Круг из стульев. Он назвал только имя. | veteran pushed into a support group, slowly opening up (film "Sheepdog", 2026) | STlRouweJ4Y | private, awaiting yes |
+| 051 | Июль. Жара. Он в длинных рукавах. | hiding combat scars, then telling them as stories (Drive On podcast "Turning Combat Scars Into Stories") | nCjdAQP9ZB0 | private, awaiting yes |
