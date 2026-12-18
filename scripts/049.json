@@ -1,0 +1,82 @@
+{
+ "id": "049",
+ "title": "Дома руки дрожат. На реке — нет. #shorts",
+ "description": "Иногда тишина лечит — если найти правильную.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #рыбалка #тишина #грустныйэдит #shorts",
+ "source_idea": "fishing/the river as a quiet remedy for a returning veteran (film 'Mend the Line') — situation only; new man, small river, dawn",
+ "lines": [
+  {
+   "text": "Он просыпается в пять. Берёт удочку.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Идёт к реке, пока город ещё спит.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Дома руки дрожат. Над чашкой. Над ключами.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Здесь нельзя торопиться. Рыба не любит резких.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "И он учится. Медленно. Заново.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Узел. Заброс. Тишина над водой.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Руки не дрожат.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

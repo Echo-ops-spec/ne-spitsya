@@ -1,0 +1,81 @@
+{
+ "id": "051",
+ "title": "Июль. Жара. Он в длинных рукавах. #shorts",
+ "description": "Шрамы — это не то, что нужно прятать. Это то, что ты пережил.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #шрамы #лето #грустныйэдит #shorts",
+ "source_idea": "hiding combat scars, then learning to tell them as stories (Drive On podcast 'Turning Combat Scars Into Stories') — situation only; new man, river in summer, nephew",
+ "lines": [
+  {
+   "text": "Июль. Все на речке в футболках.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он в длинных рукавах. Как всегда.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Племянник тянет его: «Дядь, пошли купаться!»",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Рукав задирается. Мальчик замолкает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сейчас спросит. И что я скажу?",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "«Больно было?» — «Было. Уже нет».",
+   "ls": 1.22,
+   "pause": 0.5,
+   "gap": true
+  },
+  {
+   "text": "Он снимает рубашку. Впервые за три года.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
