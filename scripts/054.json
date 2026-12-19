@@ -1,0 +1,82 @@
+{
+ "id": "054",
+ "title": "Сын спит при свете. Отец знает почему. #shorts",
+ "description": "Некоторые вещи не нужно объяснять. Тот, кто был там, просто садится рядом.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #отециСын #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran father recognizing his own war in the son who came back changed (In the Valley of Elah, 2007, via Film Threat '10 films about veterans returning home') — situation only; new family, kitchen at night, tea",
+ "lines": [
+  {
+   "text": "Сын вернулся месяц назад.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Садится лицом к двери. Спит при свете.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Мать плачет. Отец молчит. Он знает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Я тоже так спал. Сорок лет назад.",
+   "ls": 1.38,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true,
+   "pitch": 0.87
+  },
+  {
+   "text": "Ночью отец выходит на кухню.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Не спится?» — «Нет, бать». — «И мне».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Они пьют чай до утра. Вдвоём не так страшно.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

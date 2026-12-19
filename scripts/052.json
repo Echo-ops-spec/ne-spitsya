@@ -1,0 +1,81 @@
+{
+ "id": "052",
+ "title": "Пёс узнал его первым. #shorts",
+ "description": "Иногда тебя прежнего помнит только тот, кто не умеет говорить.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #собака #дом #грустныйэдит #shorts",
+ "source_idea": "old dog recognizing the returning man first, when people don't (Argos in Homer's Odyssey; Newcastle University 2026 commentary) — situation only; new man, village street, mother at the gate",
+ "lines": [
+  {
+   "text": "Девять месяцев. Он идёт по своей улице.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Худой. Борода. Чужая куртка.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Мама у калитки смотрит — и не узнаёт.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Мам, это я. Неужели так видно?",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "А старый пёс поднимает голову.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Скулит. Ползёт к нему по снегу.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Хоть кто-то помнит его прежним.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

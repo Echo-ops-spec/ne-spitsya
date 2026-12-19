@@ -1,0 +1,81 @@
+{
+ "id": "053",
+ "title": "Мама просит зарубить петуха. Он не может. #shorts",
+ "description": "Там он видел достаточно. Здесь он выбирает жизнь.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #новыйгод #мама #грустныйэдит #shorts",
+ "source_idea": "returned man who can no longer bring himself to kill anything alive (The Deer Hunter, 1978, via Film Threat '10 films about veterans returning home') — situation only; new man, New Year's Eve, mother, rooster",
+ "lines": [
+  {
+   "text": "Тридцать первое. Мама: «Сходи за петухом».",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он берёт топор. Как в детстве.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Петух кричит. Бьётся в руках.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Тихо, тихо. Я не буду.",
+   "ls": 1.18,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он сидит на колоде. Петух затих у него на коленях.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Ты чего?» — «Пусть живёт, мам».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Хватит с него. Он видел достаточно.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}
