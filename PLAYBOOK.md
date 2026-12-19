@@ -71,3 +71,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 049 | Дома руки дрожат. На реке — нет. | fishing/the river as a quiet remedy after war (film "Mend the Line") | qNrpmbMD-g8 | scheduled 2026-12-19 20:00 Riga |
 | 050 | Круг из стульев. Он назвал только имя. | veteran pushed into a support group, slowly opening up (film "Sheepdog", 2026) | STlRouweJ4Y | scheduled 2026-12-20 04:00 Riga |
 | 051 | Июль. Жара. Он в длинных рукавах. | hiding combat scars, then telling them as stories (Drive On podcast "Turning Combat Scars Into Stories") | nCjdAQP9ZB0 | scheduled 2026-12-20 12:00 Riga |
+| 052 | Пёс узнал его первым. | old dog recognizing the returning man first, when people don't (Argos in Homer's Odyssey; Newcastle University 2026 commentary) | W8S8npHIsOs | private, awaiting user OK |
+| 053 | Мама просит зарубить петуха. Он не может. | returned man who can no longer kill anything alive (film "The Deer Hunter", via Film Threat "10 films about veterans returning home") | XXioTQTv-w4 | private, awaiting user OK |
+| 054 | Сын спит при свете. Отец знает почему. | veteran father recognizing his own war in his returned son (film "In the Valley of Elah", via Film Threat list) | yUQJnO0-_Qs | private, awaiting user OK |
