@@ -74,3 +74,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 052 | Пёс узнал его первым. | old dog recognizing the returning man first, when people don't (Argos in Homer's Odyssey; Newcastle University 2026 commentary) | W8S8npHIsOs | scheduled 2026-12-20 20:00 Riga |
 | 053 | Мама просит зарубить петуха. Он не может. | returned man who can no longer kill anything alive (film "The Deer Hunter", via Film Threat "10 films about veterans returning home") | XXioTQTv-w4 | scheduled 2026-12-21 04:00 Riga |
 | 054 | Сын спит при свете. Отец знает почему. | veteran father recognizing his own war in his returned son (film "In the Valley of Elah", via Film Threat list) | yUQJnO0-_Qs | scheduled 2026-12-21 12:00 Riga |
+| 055 | Сын играет в войну. Отец уходит на балкон. | wounded father at home while his young sons grow up around his war (documentary "Father Soldier Son", RogerEbert.com review) | JcWoJp4ipeE | private, awaiting yes |
+| 056 | Графа «навыки». Он смотрит на неё час. | war skills don't fit a civilian résumé (Coming Home Well podcast "Career Transitions from Military to Civilian Life") | FXHvt0-XR1I | private, awaiting yes |
+| 057 | Старик на скамейке не задал ни одного вопроса. | returning warriors need elders who listen without judging (Edward Tick, "Warrior's Return") | WCMFAqkCXUA | private, awaiting yes |
