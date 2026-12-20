@@ -1,0 +1,82 @@
+{
+ "id": "056",
+ "title": "Графа «навыки». Он смотрит на неё час. #shorts",
+ "description": "Чему его там научили, в анкету не помещается.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #работа #ночь #грустныйэдит #shorts",
+ "source_idea": "veterans can't translate what they learned at war into a civilian résumé (Coming Home Well podcast, 'Career Transitions from Military to Civilian Life') — situation only; night, laptop, job application form",
+ "lines": [
+  {
+   "text": "Третий месяц он ищет работу.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Анкета. Графа: «Ваши навыки».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он пишет: «Работа в команде». Стирает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Я умею не спать трое суток. Молчать, когда страшно.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Умею вынести друга на себе.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Курсор мигает. Час. Второй.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Он пишет: «Не бросаю своих». И нажимает «отправить».",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

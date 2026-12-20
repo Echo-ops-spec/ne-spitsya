@@ -1,0 +1,81 @@
+{
+ "id": "055",
+ "title": "Сын играет в войну. Отец уходит на балкон. #shorts",
+ "description": "Детская игра. Для него — звук, который не отпускает.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #отециСын #ночь #грустныйэдит #shorts",
+ "source_idea": "wounded father at home while his young sons grow up around his war (documentary 'Father Soldier Son', 2020, RogerEbert.com review) — situation only; new family, toy soldiers on a carpet, balcony",
+ "lines": [
+  {
+   "text": "Сын нашёл коробку со старыми солдатиками.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Строит их на ковре. «Бах! Бах!»",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Отец молча встаёт и выходит на балкон.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Только не «бах», сынок. Только не это.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Через минуту дверь скрипит. Сын выходит следом.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "«Пап, ты чего?» — «Ничего. Дышу».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Вечером солдатики строят мост. Без войны.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 1
+}

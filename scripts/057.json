@@ -1,0 +1,81 @@
+{
+ "id": "057",
+ "title": "Старик на скамейке не задал ни одного вопроса. #shorts",
+ "description": "Иногда нужен не совет. Нужен тот, кто просто выслушает.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ветеран #ночь #грустныйэдит #shorts",
+ "source_idea": "returning warriors need elders who listen without judging so the story can be told (Edward Tick, 'Warrior's Return') — situation only; new place, river bench at night, old stranger",
+ "lines": [
+  {
+   "text": "Не спится. Он сидит на скамейке у реки.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Рядом садится старик с палочкой.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Долго молчат. Потом старик говорит:",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "«Я тоже там был. Давно. На другой».",
+   "ls": 1.38,
+   "pause": 0.5,
+   "gap": true,
+   "pitch": 0.87
+  },
+  {
+   "text": "И он рассказывает. Впервые. Всё.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Старик ни о чём не спрашивает. Только кивает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Утром ноша стала легче. Совсем чуть-чуть.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
