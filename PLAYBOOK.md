@@ -77,3 +77,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 055 | Сын играет в войну. Отец уходит на балкон. | wounded father at home while his young sons grow up around his war (documentary "Father Soldier Son", RogerEbert.com review) | JcWoJp4ipeE | scheduled 2026-12-21 20:00 Riga |
 | 056 | Графа «навыки». Он смотрит на неё час. | war skills don't fit a civilian résumé (Coming Home Well podcast "Career Transitions from Military to Civilian Life") | FXHvt0-XR1I | scheduled 2026-12-22 04:00 Riga |
 | 057 | Старик на скамейке не задал ни одного вопроса. | returning warriors need elders who listen without judging (Edward Tick, "Warrior's Return") | WCMFAqkCXUA | scheduled 2026-12-22 12:00 Riga |
+| 058 | Коробка из-под обуви. Его письма маме. | veteran finds the letters he wrote home, kept by his late mother (Military Times "Veteran reflects on Vietnam through old letters home") | yFIdT3rem6E | private, awaiting yes |
+| 059 | Ночью в машине он слышит друга. Сзади. | still hearing a fallen friend years later, learning to let go (film "My Dead Friend Zoe", Military Times 2025) | NAMUKfCeGzg | private, awaiting yes |
+| 060 | Его отпустили домой раньше. На три дня. | guilt of the one who left before his unit was ambushed (NPR 2025, Quil Lawrence on Dave Carlson) | PA3pg-TzgMY | private, awaiting yes |
