@@ -1,0 +1,82 @@
+{
+ "id": "060",
+ "title": "Его отпустили домой раньше. На три дня. #shorts",
+ "description": "Мама благодарит тот поезд. Он — нет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #вина #ночь #грустныйэдит #shorts",
+ "source_idea": "guilt of the one who left the unit shortly before his comrades were ambushed (NPR 2025, Quil Lawrence on Iraq veteran Dave Carlson) — situation only; new setting: early train home, mother at the station, phone call three days later",
+ "lines": [
+  {
+   "text": "Его отпустили домой на три дня раньше.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "На вокзале мама плакала от счастья.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Через три дня позвонил ротный.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Та же дорога. Те же ребята. Только без него.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Я бы ничего не изменил. Я знаю.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Но я должен был быть там.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Мама до сих пор благодарит тот поезд. Он — нет.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}

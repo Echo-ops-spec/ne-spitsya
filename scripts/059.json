@@ -1,0 +1,81 @@
+{
+ "id": "059",
+ "title": "Ночью в машине он слышит друга. Сзади. #shorts",
+ "description": "Иногда друг уходит не сразу. Он ещё долго едет с тобой.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #друг #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran still hears and talks with a fallen friend years later, slowly learning to let go (film 'My Dead Friend Zoe', Military Times 2025) — situation only; new setting: night drive on an empty road, friend's voice from the back seat",
+ "lines": [
+  {
+   "text": "Три часа ночи. Пустая дорога.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он едет просто так. Чтобы не лежать.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сзади знакомый смех. Как тогда, в кузове.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ну чего ты ползёшь, брат? Дави.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он улыбается. И отвечает вслух.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Три года он не смотрит в зеркало заднего вида.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сегодня посмотрел. Там пусто. И он не заплакал.",
+   "ls": 1.3,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

@@ -1,0 +1,81 @@
+{
+ "id": "058",
+ "title": "Коробка из-под обуви. Его письма маме. #shorts",
+ "description": "Он писал «всё хорошо». Она всё понимала.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #мама #письма #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran finds the letters he wrote home from war, kept by his late mother for decades (Military Times, 'Veteran reflects on Vietnam through old letters home') — situation only; new place: clearing her flat, shoebox on the wardrobe",
+ "lines": [
+  {
+   "text": "Он разбирает мамину квартиру.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "На шкафу — коробка из-под обуви.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Внутри его письма. Оттуда. Все до одного.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "«Мам, всё хорошо. Кормят хорошо. Тихо».",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он помнит, какой была та ночь. Совсем не тихой.",
+   "ls": 1.22,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "На конверте мамин почерк. Карандашом.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "«Знаю, сынок. Жду».",
+   "ls": 1.35,
+   "pause": 1.5
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
