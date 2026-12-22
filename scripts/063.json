@@ -1,0 +1,77 @@
+{
+ "id": "063",
+ "title": "Плакат «С возвращением». Он заперся в ванной. #shorts",
+ "description": "Они ждали того, кто уехал.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #семья #ночь #грустныйэдит #shorts",
+ "source_idea": "welcome-home celebrations vs. how the returning man actually feels (Library of Congress Folklife / Veterans History Project \"Making It Home: Welcome Home\") — situation only; new setting: family party with balloons, a popping cork, bathroom with the tap running",
+ "lines": [
+  {
+   "text": "Шарики. Плакат: «С возвращением, сынок!»",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он улыбался всем два часа подряд.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Потом кто-то громко хлопнул пробкой.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он заперся в ванной и включил воду.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Они ждали того, кто уехал.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "А приехал я.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Плакат висит до сих пор. Он ещё не вернулся.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}

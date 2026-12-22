@@ -1,0 +1,77 @@
+{
+ "id": "062",
+ "title": "Новогодняя ночь. Звонит друг. Оттуда. #shorts",
+ "description": "Куранты бьют. Он ждёт одно слово.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #друг #новыйгод #ночь #грустныйэдит #shorts",
+ "source_idea": "holidays apart: deployed troops and their people at home holding on through calls (Wounded Warrior Project \"The Heartache of Deployment – and the Joy of Connections – During the Holidays\") — situation only; new setting: the returned man gets a New Year video call from a friend still out there",
+ "lines": [
+  {
+   "text": "Без пяти двенадцать. Звонит друг.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "На экране темнота и знакомый фонарик.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Год назад этот фонарик держал он сам.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ну что, брат, как там у вас, на гражданке?",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Тепло. Светло. Салатов на неделю.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "И мне стыдно, что я здесь.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Куранты бьют. Он ждёт одно слово: живой.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}

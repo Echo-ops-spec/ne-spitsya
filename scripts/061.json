@@ -1,0 +1,77 @@
+{
+ "id": "061",
+ "title": "Мама опять подарила носки. Он не смеётся. #shorts",
+ "description": "Для всех это шутка. Для него — нет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #новыйгод #память #грустныйэдит #shorts",
+ "source_idea": "troops at war longed for home comforts and got socks for Christmas (Military Times 2025 \"We pined for the comforts of home. We got socks for Christmas instead\") — situation only; new setting: New Year at mother's table, one dry pair shared with a friend",
+ "lines": [
+  {
+   "text": "Новый год. Мама опять дарит ему шерстяные носки.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Все смеются: ну мам, опять носки?",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Той зимой в окопе у него промокло всё.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сухие носки были дороже еды.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Одна сухая пара на двоих. По очереди.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Его очередь так и не наступила.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Он надевает их сразу. И говорит: спасибо, мам.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 1
+}
