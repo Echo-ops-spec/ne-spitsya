@@ -1,0 +1,77 @@
+{
+ "id": "064",
+ "title": "Три работы. И ни минуты тишины. #shorts",
+ "description": "Он нигде не опаздывает. Только домой.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "overworking 80–120 hours a week to avoid depression and sleeplessness after service (Mission Roll Call Veteran Voices \"The man who finally came home\") — situation only; new setting: building site by day, night deliveries, fixing neighbours' cars on weekends",
+ "lines": [
+  {
+   "text": "Днём он на стройке. Ночью развозит заказы.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "По выходным чинит соседям машины.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Жена спросила: когда ты просто посидишь?",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он сказал: потом. Третий год — потом.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Если остановлюсь — догонит.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Там тоже нельзя было стоять.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Он нигде не опаздывает. Только домой.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}

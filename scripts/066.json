@@ -1,0 +1,82 @@
+{
+ "id": "066",
+ "title": "Он спасал всех. Кроме себя. #shorts",
+ "description": "«Пап, а тебе кто помогает?»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "the one who always helps others and sees himself as invincible; learning that vulnerability is strength (VA News, former combat medic on PTSD) — situation only; new setting: neighbour, missing friend, daughter's question at night",
+ "lines": [
+  {
+   "text": "Он всегда первым приходит на помощь.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Сосед упал — он донёс. Друг пропал — он нашёл.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там он тащил на себе других. Про себя не думал.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Дочка спросила: пап, а тебе кто помогает?",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Никто. Я же сильный.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Я так устал быть сильным.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "В три ночи он впервые сказал: мне плохо. И стало легче.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}

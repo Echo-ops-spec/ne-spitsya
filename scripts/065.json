@@ -1,0 +1,77 @@
+{
+ "id": "065",
+ "title": "Все говорят ему: «Забудь». #shorts",
+ "description": "Не надо забывать. Надо, чтобы кто-то выслушал.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "a returned man told by everyone to suppress his memories and just move on (Terri Lewis, \"When They Came Home\", Kirkus 2026) — situation only; new setting: modern day, mother, boss and brother each say «забудь»",
+ "lines": [
+  {
+   "text": "Забудь, сынок. Было и прошло, — говорит мама.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Забудь, — говорит начальник. Работай.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Забудь, — пишет брат под старым фото.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он кивает всем. Он очень старается.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Я забыл пароли. Дни рождения. Номер квартиры.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "А тот вечер помню по секундам.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Не надо забывать. Надо, чтобы кто-то выслушал.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 3
+}
