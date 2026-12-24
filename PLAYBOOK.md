@@ -86,6 +86,6 @@ Language: Russian. Voice: Piper "ruslan" (downloaded automatically). Theme: war,
 | 064 | Три работы. И ни минуты тишины. | overworking to outrun depression and sleeplessness after service (Mission Roll Call "The man who finally came home") | JqnQil-OYnM | scheduled 2026-12-24 20:00 Riga |
 | 065 | Все говорят ему: «Забудь». | everyone urges the returned man to suppress his memories and move on (Terri Lewis, "When They Came Home", Kirkus 2026) | mv02DuhnI20 | scheduled 2026-12-25 04:00 Riga |
 | 066 | Он спасал всех. Кроме себя. | the one who helps everyone learns vulnerability is strength (VA News, former combat medic on PTSD) | oW7kLEM59RU | scheduled 2026-12-25 12:00 Riga |
-| 067 | Ночной каток. Он снова в команде. | army medic healing through playing on a team again (Emory Healthcare "From Battlefield to Baseball Field") | sUKAdD8146M | private, awaiting yes |
-| 068 | Три часа ночи. Он считает хорошее. | gratitude practice as a path to peace (VA Live Whole Health #344 "Gratitude and the path to peace") | 5vpz4dJTWSI | private, awaiting yes |
-| 069 | Сказка про лося, который вернулся. | veteran explains PTSD to kids through a picture book (HeraldNet "Welcome Home, Sgt. Bear") | PDZ8z4OVnzw | private, awaiting yes |
+| 067 | Ночной каток. Он снова в команде. | army medic healing through playing on a team again (Emory Healthcare "From Battlefield to Baseball Field") | sUKAdD8146M | scheduled 2026-12-25 20:00 Riga |
+| 068 | Три часа ночи. Он считает хорошее. | gratitude practice as a path to peace (VA Live Whole Health #344 "Gratitude and the path to peace") | 5vpz4dJTWSI | scheduled 2026-12-26 04:00 Riga |
+| 069 | Сказка про лося, который вернулся. | veteran explains PTSD to kids through a picture book (HeraldNet "Welcome Home, Sgt. Bear") | PDZ8z4OVnzw | scheduled 2026-12-26 12:00 Riga |
