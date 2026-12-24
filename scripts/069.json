@@ -1,0 +1,81 @@
+{
+ "id": "069",
+ "title": "Сказка про лося, который вернулся. #shorts",
+ "description": "«Пап, а лось потом стал прежним?»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran who wrote a children's picture book to explain PTSD to kids (HeraldNet \"Welcome Home, Sgt. Bear\") — situation only; new setting: father makes up a bedtime story for his son at night about an elk",
+ "lines": [
+  {
+   "text": "Сын не понимает, почему папа вздрагивает.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Поэтому вечером он рассказывает сказку.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Жил-был лось. Он долго был в далёком лесу. Там было громко.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Лось вернулся. Но лес внутри остался.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Пап, а лось потом стал прежним?",
+   "ls": 1.25,
+   "pause": 0.45,
+   "gap": true
+  },
+  {
+   "text": "Не знаю, сынок. Я каждый день стараюсь.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Он почти стал прежним, сказал отец. Ему помог маленький лосёнок.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}

@@ -1,0 +1,82 @@
+{
+ "id": "068",
+ "title": "Три часа ночи. Он считает хорошее. #shorts",
+ "description": "Не плохое. Хорошее. Три вещи.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "gratitude practice as a path to peace for veterans (VA Live Whole Health #344 \"Gratitude and the path to peace\") — situation only; new setting: man awake at 3am names three good things of the day instead of counting old losses",
+ "lines": [
+  {
+   "text": "Раньше в три ночи он считал тех, кого нет.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Каждого. По именам. До самого утра.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Хлопок за окном — и он снова там.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Теперь он делает по-другому.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Раз. Сын засмеялся за ужином.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Два. Чай был горячий. Три. Я дома.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "Он не забыл тех, кого нет. Он просто учится считать живых.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 1
+}

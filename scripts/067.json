@@ -1,0 +1,82 @@
+{
+ "id": "067",
+ "title": "Ночной каток. Он снова в команде. #shorts",
+ "description": "«Ты где был?» — «Далеко». — «Вставай на ворота».\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "army medic finding healing and belonging again through playing on a team (Emory Healthcare \"From Battlefield to Baseball Field\") — situation only; new setting: amateur night hockey on a frozen pond, old men's team",
+ "lines": [
+  {
+   "text": "Год он не выходил из дома после смены.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Сосед позвал: у нас каток, нам вратаря не хватает.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там тоже была команда. Он помнит каждого.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он боялся, что спросят. Никто не спросил.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Вставай на ворота. Не пропускай.",
+   "ls": 1.32,
+   "pause": 0.45,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Свои рядом. Можно дышать.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "inner": true
+  },
+  {
+   "text": "В час ночи он ехал домой. И впервые хотел спать.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": null
+}
