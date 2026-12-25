@@ -1,0 +1,81 @@
+{
+ "id": "070",
+ "title": "Через тридцать лет он вернулся на то поле. #shorts",
+ "description": "Теперь там пшеница.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran returns decades later to where he fought and meets former enemies (documentary \"Home From the Vietnam War\", Film Threat review) — situation only; new setting: old man alone at a wheat field, an old man of his age on a bench",
+ "lines": [
+  {
+   "text": "Через тридцать лет он приехал на то поле.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Теперь тут пшеница. И дети гоняют мяч.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "А он помнит здесь каждую воронку.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "На краю поля сидит старик. Его ровесник.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Тогда мы были по разные стороны этого поля.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Старик молча подвинулся на скамейке.",
+   "ls": 1.25,
+   "pause": 0.45
+  },
+  {
+   "text": "Они сидели до темноты. Им ничего не нужно было объяснять.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}

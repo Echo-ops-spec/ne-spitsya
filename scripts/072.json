@@ -1,0 +1,81 @@
+{
+ "id": "072",
+ "title": "Он пошёл в хор. И встал в последний ряд. #shorts",
+ "description": "«Чуть тише. Ты не один поёшь.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "returned soldier feels misunderstood, afraid people see him as a monster; finds acceptance in a creative community (Psychology Today \"A Soldier's Perspective\") — situation only; new setting: small-town choir in an old house of culture",
+ "lines": [
+  {
+   "text": "Дома он боялся людей. Точнее — их глаз.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Как будто все видят, где он был.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там его голос был приказом. Его слышали все.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сосед позвал его в хор. В старый дом культуры.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Последний ряд. Он открыл рот — и ничего.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Сейчас все обернутся. И увидят.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Никто не обернулся. Ему просто сказали: чуть тише, ты не один поёшь.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}
