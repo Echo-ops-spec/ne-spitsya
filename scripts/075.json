@@ -1,0 +1,81 @@
+{
+ "id": "075",
+ "title": "Пятнадцать лет всё было нормально. #shorts",
+ "description": "«Не про войну. Про себя.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "PTSD surfacing many years late, after a long 'normal' life (Scott Artal, 'Fifteen Years Late: A Soldier's Guide to Surviving PTSD') — situation only; new setting: father whose son turns the age he was when he left",
+ "lines": [
+  {
+   "text": "Пятнадцать лет всё было нормально. Работа. Дом. Рыбалка.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он почти не вспоминал.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сыну исполнилось девятнадцать. Столько же было ему.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "В ту ночь он впервые проснулся там.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Он такой же. Совсем мальчишка.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Утром сын спросил: пап, ты чего не спишь?",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "И он впервые рассказал. Не про войну. Про себя.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 3
+}

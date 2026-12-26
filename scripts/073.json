@@ -1,0 +1,81 @@
+{
+ "id": "073",
+ "title": "Он спит по двадцать минут. Три года. #shorts",
+ "description": "«Впервые за три года — до утра.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "combat-conditioned sleep: tactical napping, waking every few minutes long after service (American Legion Tango Alpha Lima, Dr. Sara Alger, 'favorite episodes of 2026') — situation only; new setting: armchair at home, wife with a blanket",
+ "lines": [
+  {
+   "text": "Кровать застелена. Он спит в кресле. В ботинках.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Двадцать минут — и глаза открываются сами.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там спали урывками. Долго спать было нельзя.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Прошло три года. А тело всё ещё на посту.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Ещё чуть-чуть. Вдруг я что-то пропущу.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Жена укрыла его пледом. И тихо выключила свет.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он открыл глаза в шесть. Впервые за три года — до утра.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}
