@@ -1,0 +1,81 @@
+{
+ "id": "077",
+ "title": "Ночью он вынес форму к мусорным бакам. #shorts",
+ "description": "«А вдруг я не виноват?»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "shame after service: throwing his uniforms away, later learning to forgive himself in therapy (American Legion, Oct 2026, 'My mental health success story: Dave Dvorak') — situation only; new setting: night courtyard, garbage bins, years later a talk with a doctor",
+ "lines": [
+  {
+   "text": "Два часа ночи. Он несёт форму к мусорным бакам.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Решил, что больше не имеет права её носить.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там он что-то не успел. Кого-то не прикрыл.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Десять лет он помнил только это. Ни одного хорошего дня.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Я всё испортил. Я не заслужил.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Врач спросил тихо: «А это правда? Проверим?»",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он впервые подумал: а вдруг я не виноват?",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}

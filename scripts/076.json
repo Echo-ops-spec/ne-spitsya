@@ -1,0 +1,81 @@
+{
+ "id": "076",
+ "title": "Дочка на сцене. Он хлопает. И ничего не чувствует. #shorts",
+ "description": "«Сегодня он почувствовал. Чуть-чуть.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "moral injury: feeling like 'an actor in some show', unable to feel at the happiest moments (American Legion Tango Alpha Lima, May 2026, 'The invisible wound that 17 years of treatment couldn't heal') — situation only; new setting: daughter's school play",
+ "lines": [
+  {
+   "text": "Школьный спектакль. Дочка играет снежинку.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Все родители смеются. Он тоже смеётся. Вовремя.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он поехал туда, чтобы защищать. А вернулся с тем, что не может простить.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "С тех пор он будто играет роль. Хорошего отца.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Почему я здесь, а не в зале с ними?",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Дочка бежит к нему: «Пап, ты видел?»",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он обнял её. И впервые за годы почувствовал. Чуть-чуть.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}
