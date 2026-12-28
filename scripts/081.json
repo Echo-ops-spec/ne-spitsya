@@ -1,0 +1,82 @@
+{
+ "id": "081",
+ "title": "Даже кофе он варит по команде. #shorts",
+ "description": "«Отбой, сынок. Здесь можно.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "returned sniper at his veteran father's rural place, everyday tasks still done like drills, near-silence between father and son (film 'Canadian Sniper', Film Threat review) — situation only; new setting: village house, coffee, woods walk",
+ "lines": [
+  {
+   "text": "Он приехал к отцу в деревню. Подальше от людей.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Кофе он варит за сорок секунд. Кровать заправляет по линейке.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там каждая минута была по команде. Иначе не выжить.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "По лесу он не гуляет. Он проверяет.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Здесь никого нет. Можно опустить плечи.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Вечером отец сел рядом. Положил руку ему на плечо.",
+   "ls": 1.22,
+   "pause": 0.55
+  },
+  {
+   "text": "«Отбой, сынок. Здесь можно».",
+   "ls": 1.38,
+   "pause": 1.5,
+   "gap": true,
+   "pitch": 0.87
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}

@@ -1,0 +1,86 @@
+{
+ "id": "080",
+ "title": "«Не годен». Жене он сказал: всё хорошо. #shorts",
+ "description": "«Мне плохо». Самые трудные слова за двадцать лет.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "officer forced into early medical retirement, losing purpose, hiding it from his wife until he finally asks for help (film 'At Ease', Rinzy Reviews) — situation only; new setting: medical board, kitchen at night",
+ "lines": [
+  {
+   "text": "Комиссия сказала коротко: «Не годен». Двадцать лет — в одну строчку.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там он знал, зачем встаёт. Там он отвечал за людей.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Дома он сказал жене: «Всё хорошо. Отдохну наконец».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Кто я теперь? Просто человек на кухне.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Каждое утро он встаёт в шесть. Бреется. И некуда идти.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Ночью жена нашла его на кухне. Он не стал врать.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "«Мне плохо». Самые трудные слова за двадцать лет.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 1
+}

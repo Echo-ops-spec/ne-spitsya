@@ -1,0 +1,75 @@
+{
+ "id": "079",
+ "title": "Пискнула микроволновка. Он вскочил. #shorts",
+ "description": "Он лечит всех. А себе диагноз поставить боится.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "combat physician whose PTSD surfaces at home as poor sleep and hypervigilance (J. Scott Henning, 'Skin Deep', Kirkus 2026) — situation only; new setting: city clinic doctor, kitchen beep",
+ "lines": [
+  {
+   "text": "Дома он снова врач. Обычная поликлиника. Насморк, давление.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Там он не спал по двое суток. Монитор пищит — значит, ещё живой.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Вечером пискнула микроволновка. Он вскочил со стула.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Жена спросила: «Ты чего?» Он сказал: «Ничего». И вышел на балкон.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Я лечу всех. А себе диагноз поставить боюсь.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Утром он записался к врачу. Впервые — как пациент.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    2,
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "ROOM"
+  }
+ ],
+ "flash_after_line": 2
+}
