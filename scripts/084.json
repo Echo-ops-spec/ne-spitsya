@@ -1,0 +1,86 @@
+{
+ "id": "084",
+ "title": "Отец сказал: «Соберись». Брат просто сел рядом. #shorts",
+ "description": "Никто ничего не чинил. Просто сидели рядом.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "isolated veteran whose father dismisses his depression, while a cousin becomes his main support (short film 'Worst Enemy', Film Threat 2026 review) — situation only; new setting: family dinner, garage, old car",
+ "lines": [
+  {
+   "text": "За ужином отец сказал: «Хватит раскисать. Соберись».",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он кивнул. И ушёл в гараж. Сидеть в темноте.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там он собирался каждый день. Здесь — не может.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Может, отец прав. Может, я просто слабый.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Ночью пришёл двоюродный брат. Без вопросов.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Сел рядом на старое сиденье. Открыл капот.",
+   "ls": 1.22,
+   "pause": 0.55
+  },
+  {
+   "text": "Никто ничего не чинил. Просто сидели рядом. До утра.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}

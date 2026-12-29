@@ -1,0 +1,92 @@
+{
+ "id": "083",
+ "title": "Мама приходит каждый день. Он не открывает. #shorts",
+ "description": "Она ни разу не спросила, почему он молчал.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "returned soldier spiralling alone after war, his mother refuses to give up on him (film 'Lonesome Soldier', Film Threat review) — situation only; new setting: apartment block stairwell, pot of soup, winter",
+ "lines": [
+  {
+   "text": "Он вернулся полгода назад. И закрылся в квартире.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Каждый вечер мама поднимается на пятый этаж. Стучит.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он стоит за дверью. И не открывает.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Там он обещал ей вернуться. Он вернулся. Но не тот.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Пусть она помнит меня прежним.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Утром у двери стоит кастрюля супа. Ещё тёплая.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Сегодня он открыл. Она просто обняла его.",
+   "ls": 1.22,
+   "pause": 0.55
+  },
+  {
+   "text": "Ни разу не спросила, почему он молчал.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    1,
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 3
+}

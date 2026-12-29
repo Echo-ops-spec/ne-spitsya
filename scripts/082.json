@@ -1,0 +1,81 @@
+{
+ "id": "082",
+ "title": "Пятую неделю он говорит о погоде. #shorts",
+ "description": "«Мне страшно спать». Первая правда за пять недель.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran back home two months, emotionally closed off even to his psychologist (film 'Between Wars', Film Threat 2026 review) — situation only; new setting: small clinic office, rainy autumn, wall clock",
+ "lines": [
+  {
+   "text": "Каждый вторник он приходит к врачу. Садится у двери.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Пятую неделю он говорит о погоде. Дождь. Пробки. Цены.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Там всё было просто. Молчишь — значит, держишься.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Скажу одно слово — и всё посыплется.",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Врач не торопит. Только часы тикают на стене.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Сегодня он долго смотрел в окно. А потом сказал.",
+   "ls": 1.22,
+   "pause": 0.55
+  },
+  {
+   "text": "«Мне страшно спать». Первая правда за пять недель.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}
