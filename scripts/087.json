@@ -1,0 +1,93 @@
+{
+ "id": "087",
+ "title": "Тридцать лет война жила у него дома. #shorts",
+ "description": "«Не жди тридцать лет».\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran lost decades and his family to war trauma, decided at 60 to fight for his life and now helps younger men (At Home with Emily, 'Haunted by War: A 50-Year Struggle with PTSD') — situation only; new setting: old man, night phone calls from young men, doctor visits",
+ "lines": [
+  {
+   "text": "Тридцать лет война жила у него дома.",
+   "ls": 1.38,
+   "pause": 0.5,
+   "pitch": 0.87
+  },
+  {
+   "text": "Он потерял жену. Работу. И себя.",
+   "ls": 1.38,
+   "pause": 0.55,
+   "pitch": 0.87
+  },
+  {
+   "text": "В шестьдесят он сказал: хватит.",
+   "ls": 1.38,
+   "pause": 0.5,
+   "pitch": 0.87
+  },
+  {
+   "text": "Поздно уже. Кому ты нужен, старик?",
+   "ls": 1.4,
+   "pause": 0.5,
+   "pitch": 0.87,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он пошёл к врачу. Потом ещё раз. И ещё.",
+   "ls": 1.38,
+   "pause": 0.5,
+   "pitch": 0.87
+  },
+  {
+   "text": "Теперь ему семьдесят. По ночам ему звонят молодые.",
+   "ls": 1.38,
+   "pause": 0.55,
+   "pitch": 0.87
+  },
+  {
+   "text": "Он говорит им одно: «Не жди тридцать лет».",
+   "ls": 1.4,
+   "pause": 1.5,
+   "pitch": 0.87,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

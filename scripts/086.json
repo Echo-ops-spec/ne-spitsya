@@ -1,0 +1,81 @@
+{
+ "id": "086",
+ "title": "«Ни царапины. Повезло», — говорят все. #shorts",
+ "description": "Целый снаружи. А внутри не хватает куска.\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "came back alive and unharmed, yet with 'a nagging sense of unrecoverable loss', unsure when he'll feel at home (Michael O'Meara, 'The Long Return', Kirkus review) — situation only; new setting: his own street, the old gate, neighbours' remarks",
+ "lines": [
+  {
+   "text": "«Ни царапины. Повезло», — говорят все.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Он улыбается. И кивает.",
+   "ls": 1.22,
+   "pause": 0.45
+  },
+  {
+   "text": "Руки целы. Ноги целы. Чего тебе ещё не хватает?",
+   "ls": 1.32,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Вечером он идёт по своей улице. И ищет дом.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Вот же он. Те же окна. Та же калитка.",
+   "ls": 1.22,
+   "pause": 0.55
+  },
+  {
+   "text": "Но что-то осталось там. И не вернулось.",
+   "ls": 1.22,
+   "pause": 0.5
+  },
+  {
+   "text": "Целый снаружи. А внутри — не хватает куска.",
+   "ls": 1.3,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    3,
+    4
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 4
+}
