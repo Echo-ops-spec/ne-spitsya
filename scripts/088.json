@@ -1,0 +1,81 @@
+{
+ "id": "088",
+ "title": "Старые ботинки. Ноги всё помнят. #shorts",
+ "description": "«Ноги всё помнят. Даже то, что он забыл».\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran keeps his worn combat boots in a footlocker; 'my feet remember them' (Michael Ramos, 'The After', Heavy Feather Review) — situation only; new setting: snowy night, clearing the yard",
+ "lines": [
+  {
+   "text": "Ночью выпал снег. Он полез в кладовку.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Под старой курткой — те самые ботинки.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Четыре года он их не трогал.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Просто почистить двор. Ничего больше.",
+   "ls": 1.35,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Он зашнуровал их, не глядя. Пальцы помнят.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Первый шаг по снегу — и он снова идёт, как там.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Ноги всё помнят. Даже то, что он забыл.",
+   "ls": 1.35,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 5
+}

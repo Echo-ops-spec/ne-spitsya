@@ -1,0 +1,81 @@
+{
+ "id": "089",
+ "title": "Семь пуговиц. Одной рукой. #shorts",
+ "description": "«Пап, ты сегодня быстрее».\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "returned soldier relearning everyday tasks like unbuttoning a shirt after losing an arm (film 'Home of the Brave', WeekendNotes review) — situation only; new setting: male lead, morning shirt, son waiting in the doorway",
+ "lines": [
+  {
+   "text": "Каждое утро у него одна задача.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Семь пуговиц. Одной рукой.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Там он всё делал быстрее всех.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Не помогай. Только не помогай.",
+   "ls": 1.35,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Сын стоит в дверях. Ждёт. Не подходит.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Двадцать минут. Последняя пуговица.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Сын говорит: «Пап, ты сегодня быстрее».",
+   "ls": 1.35,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4,
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}
