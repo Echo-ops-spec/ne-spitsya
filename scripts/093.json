@@ -1,0 +1,88 @@
+{
+ "id": "093",
+ "title": "Иголка и нитка. Так его научил тесть. #shorts",
+ "description": "«Иголка тонкая. Но держит его крепче всего.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "veteran calms his mind with cross-stitch, taught by his father-in-law, also a veteran; embarrassed at first (Wounded Warrior Project, 'Healing PTSD One Stitch at a Time') — situation only; new setting: 3am kitchen, a silent box of threads",
+ "lines": [
+  {
+   "text": "С тех пор как он вернулся, у него дрожат руки.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Тесть тоже был там. Давно. Понял всё без слов.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Однажды он молча принёс коробку: нитки, иголки, пяльцы.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "«Держи. Мне помогало».",
+   "ls": 1.38,
+   "pause": 0.55,
+   "pitch": 0.87
+  },
+  {
+   "text": "Вышивать? Мне? Смешно.",
+   "ls": 1.35,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Теперь в три ночи он сидит на кухне. Крестик. Ещё крестик.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Пока руки заняты, голова молчит.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Иголка тонкая. Но держит его крепче всего.",
+   "ls": 1.35,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    1,
+    2,
+    3
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5,
+    6
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    7
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

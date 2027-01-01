@@ -1,0 +1,86 @@
+{
+ "id": "091",
+ "title": "В витрине их двое. Один дома. Другой — ещё там. #shorts",
+ "description": "«Он до сих пор не знает, который из них вернулся.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "feeling split in two after war: one man at home, the other still there, 'one alive, the other a ghost' (Brian Turner, 'My Life as a Foreign Country', Connecticut Public review) — situation only; new setting: winter evening, taking his son to the ice rink, reflection in a shop window",
+ "lines": [
+  {
+   "text": "Вечером он ведёт сына на каток. Смеётся.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "В тёмной витрине он видит двоих.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Один держит за руку сына.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Другой так и стоит в том поле. Ночью.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Не оборачивайся. Иди дальше.",
+   "ls": 1.35,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "Дома один укладывает сына спать. Второй — у окна, до утра.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Он до сих пор не знает, который из них вернулся.",
+   "ls": 1.35,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": "WAR"
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": null
+}

@@ -1,0 +1,86 @@
+{
+ "id": "092",
+ "title": "Он шутил весь вечер. Чтобы никто не спросил. #shorts",
+ "description": "«Самый смешной за столом. И самый испуганный.»\n\nЕсли тебе тяжело — поговори с кем-то. Ты не один.\n\nне спится — мысли, которые приходят в 3 часа ночи.\n#птср #война #возвращение #ночь #грустныйэдит #shorts",
+ "source_idea": "returned man whose cheerful, easygoing manner is an act hiding fear and hurt (K.G. Mach, 'Present Still Missing', Kirkus review) — situation only; new setting: family dinner in his honour, washing dishes after the guests leave",
+ "lines": [
+  {
+   "text": "Родня собралась за большим столом. Встречают его.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Он шутит. Про еду, про погоду, про себя.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Все смеются. Дядя хлопает его по плечу.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Только не замолкай. Замолчишь — спросят.",
+   "ls": 1.35,
+   "pause": 0.5,
+   "gap": true,
+   "inner": true
+  },
+  {
+   "text": "За полночь гости расходятся. Становится тихо.",
+   "ls": 1.3,
+   "pause": 0.55
+  },
+  {
+   "text": "Он моет посуду. Долго. Одну и ту же тарелку.",
+   "ls": 1.3,
+   "pause": 0.5
+  },
+  {
+   "text": "Самый смешной за столом. И самый испуганный.",
+   "ls": 1.35,
+   "pause": 1.5,
+   "gap": true
+  }
+ ],
+ "groups": [
+  {
+   "lines": [
+    0,
+    1
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    2
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    3
+   ],
+   "scene": null
+  },
+  {
+   "lines": [
+    4
+   ],
+   "scene": "HOME"
+  },
+  {
+   "lines": [
+    5
+   ],
+   "scene": "ROOM"
+  },
+  {
+   "lines": [
+    6
+   ],
+   "scene": null
+  }
+ ],
+ "flash_after_line": 2
+}
